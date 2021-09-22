@@ -1,0 +1,42 @@
+Welcome to the Creativity Amplification wiki.
+
+This wiki aims to explain and organise the contents of the Creativity Amplification toolkits as well as providing an online version of their content. All information in the wiki is also available via the Github folder structure as PDFs.
+
+# Toolkits Overview
+
+These toolkits are intended for aspiring games writers and makers. They assume some level of technical understanding and a grasp of the fundamentals of writing in general and for interactive formats in particular, but are primarily aimed at writers with limited or no coding knowledge. The approaches outlined in these guides are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of writing tools and technologies.
+
+## Writing for AI
+
+The main focus of this toolkit is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
+Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be more interested in the Toolkit Writing with AI. 
+
+## Writing with AI
+
+This toolkit is intended for writers who have never worked with AI but are curious as to how it might be applied to their work or benefit their writing. The guide assumes no previous knowledge of AI or coding.
+
+## Writing with Text Generators
+
+This toolkit is intended for writers who have never worked with text generators but are curious as to how they might be applied to their work or benefit their writing. The guide assumes no previous knowledge of text generation or coding. However, it attempts to be low code rather than no code and assumes a basic understanding of common interactive fiction (IF) authoring tools such as [Bitsy](https://ledoux.itch.io/bitsy), [Twine](https://twinery.org/) (Harlowe) and [Ink](https://www.inklestudios.com/ink/web-tutorial/). Users of this toolkit may want to familiarise themselves with at least one of these tools prior to commencing.
+
+# Bibliography
+
+Full list of and links to all works cited, plus additional sites and resources which may be useful.
+
+# Case Studies
+Experiments undertaken during the development of this toolkit, with explanations of processes, plus example documents and interactive works.
+
+## AI-Powered Case Studies
+Experiments which specifically explore techniques and processes for writing with and for AI-powered technologies. 
+
+## Text Generation Case Studies
+Experiments which specifically explore techniques and processes for writing with and for text generation technologies.
+
+# Glossary
+
+A glossary of terms used across the toolkits.
+
+# Quick Start Guide
+
+A summary of the experimentation method used across the toolkits.
+
