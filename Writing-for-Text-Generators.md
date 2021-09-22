@@ -107,7 +107,7 @@ Anne Friedberg, (1991) ‘”Cut-ups”: A *Syn*ema of the text’, in William S
 
 *Format:* Trice
 
-*Creators:* Michael Thomét 
+*Creator:* Michael Thomét 
 
 *Premise:* The reader-player wanders around a zoo with a variety of environments, each of which house strange creatures. 
 
@@ -124,7 +124,7 @@ Tables are probably the simplest version of a generative narrative system. They 
 
 *[Public Disgrace Generator](https://www.mcsweeneys.net/articles/public-disgrace-generator)* 
 
-*Developer:* Colin Heasley and Emma Brewer
+*Creators:* Colin Heasley and Emma Brewer
 
 *Overview:* Readers configure their own personalised phrase based on the initials of their name and street, plus the day of their birthday. Each part of the sentence has been carefully selected so that it will fit together into  a humorous sentence no matter what. This particular table is a ‘oneshot’ – it will always give the same answer due to the nature of the question. However, choosing changeable answers such as ‘the food you last ate’ could make for a replayable alternative, or by converting it into a grammar containing every possible variation with the system selecting one at random. 
 
@@ -135,7 +135,7 @@ As Anastasia Salter and Stuart Moulthrop point out in their [introduction to tex
 
 *[Tracery](https://tracery.io/)* 
 
-*Developer:* Kate Compton
+*Creator:* Kate Compton
 
 *Overview:* Text is written as simple sentences, with selected words having multiple possible outcomes. The system selects one outcome from its pre-authored lists and recombines them to output a newly generated sentence. This method can be repeated and expanded as needed, with sentences nested inside one other for greater complexity and variation.
 
@@ -146,7 +146,7 @@ As Anastasia Salter and Stuart Moulthrop point out in their [introduction to tex
 
 *[Harlowe Storylets Example](https://twinery.org/cookbook/storylets/harlowe/harlowe_storylets.html)* 
 
-*Developer:* Twine
+*Creators:* Twine team
 
 *Overview:* This very short demo shows how a storylet-based narrative written in Twee code looks to the end user – essentially indistinguishable from a standard Twine. The key differences here are on the writing side rather than the output. This particular example uses a cycling link to set a variable, which in turn dictates which storylet is shown.  
 
