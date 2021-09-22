@@ -193,7 +193,7 @@ All of these systems have tutorials or guides available, but for more ideas and 
 ### 3.2.2 Exercise 4: Narrative Integration
 
 ***
-**“Mix authored and procedural […] [and] combine techniques – a single approach is unlikely to be flexible enough.”**
+*“Mix authored and procedural […] [and] combine techniques – a single approach is unlikely to be flexible enough.”*
 Nate Austin (2021). ‘Procgen in Wildermyth: Storytelling’. BUas Games. [YouTube](https://www.youtube.com/watch?v=A5BGDbLFRrE). 22:19
 
 ***
