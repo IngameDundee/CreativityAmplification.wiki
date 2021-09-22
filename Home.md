@@ -9,7 +9,7 @@ These toolkits are intended for aspiring games writers and makers. They assume s
 ## Writing for AI
 
 The main focus of this toolkit is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
-Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be more interested in the Toolkit Writing with AI. 
+Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be more interested in the toolkit [Writing with AI](https://github.com/IngameDundee/CreativityAmplification/wiki#writing-for-ai). 
 
 ## Writing with AI
 
