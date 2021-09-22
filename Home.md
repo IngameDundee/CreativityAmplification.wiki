@@ -15,7 +15,7 @@ Writers who do not work or intend to work within games but are nevertheless inte
 
 This toolkit is intended for writers who have never worked with AI but are curious as to how it might be applied to their work or benefit their writing. The guide assumes no previous knowledge of AI or coding.
 
-## Writing with Text Generators
+## [Writing with Text Generators](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Text-Generators)
 
 This toolkit is intended for writers who have never worked with text generators but are curious as to how they might be applied to their work or benefit their writing. The guide assumes no previous knowledge of text generation or coding. However, it attempts to be low code rather than no code and assumes a basic understanding of common interactive fiction (IF) authoring tools such as [Bitsy](https://ledoux.itch.io/bitsy), [Twine](https://twinery.org/) (Harlowe) and [Ink](https://www.inklestudios.com/ink/web-tutorial/). Users of this toolkit may want to familiarise themselves with at least one of these tools prior to commencing.
 
