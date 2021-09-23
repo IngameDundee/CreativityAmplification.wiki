@@ -17,7 +17,7 @@ Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambrid
 
 Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/abs/10.1145/3383668.3419913>
 
-Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).
+Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7). (Forthcoming)
 
 Clark, Lynda (2021) ‘Mechanical Oracles: Writing for Talking Machines’, MIX Conference. 27th June 2021. <https://www.youtube.com/watch?v=mkstioADojU> 
 
@@ -112,33 +112,49 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 [StoryAssembler](https://github.com/LudoNarrative/StoryAssembler)
 
 [Text Synth](https://bellard.org/textsynth/)
-Tracery
-Trice
-Twine
-Write with Transformer
+
+[Tracery](http://tracery.io/editor/)
+
+[Trice](https://github.com/incobalt/Trice/blob/master/README.md)
+
+[Twine](https://twinery.org/)
+
+[Write with Transformer](https://transformer.huggingface.co/)
 
 ## Inspiration
-AI Weirdness
-BBC Script Library
-Google’s AI writing experiments
-Project Gutenberg (free ebooks and web versions of out of copyright novels and essays)
+[AI Weirdness](https://aiweirdness.com/)
+
+[BBC Script Library](https://www.bbc.co.uk/writersroom/scripts)
+
+[Google’s AI writing experiments](https://experiments.withgoogle.com/collection/aiwriting)
+
+[Project Gutenberg](https://www.gutenberg.org/) (free ebooks and web versions of out of copyright novels and essays)
 
 ## Interactive Narrative (General)
-Emily Short’s Interactive Storytelling
-Hypertext Narratives
-Twine for Beginners
+[Emily Short’s Interactive Storytelling](https://emshort.blog/)
+
+[Hypertext Narratives](http://doi.org/10.3998/mpub.12255695)
+
+[Twine for Beginners](https://damonwakes.wordpress.com/twine-for-beginners/) by Damon Wakes
 
 ## Characters and Personas
-Character Profile: A Guide and Template
-Conversation Design Process – Create a Persona
-Modeling Conversation Flow: Types of NPC Initiative (the first in a series of blog posts by Emily Short on designing interactive conversations)
-The Ultimate Character Questionnaire
+
+[Character Profile: A Guide and Template](https://www.writers-online.co.uk/how-to-write/character-profile-a-guide-and-template/)
+
+[Conversation Design Process – Create a Persona](https://web.archive.org/web/20200813214219if_/https:/designguidelines.withgoogle.com/conversation/conversation-design-process/create-a-persona.html#create-a-persona-what-voice-should-i-choose)
+
+[Modeling Conversation Flow: Types of NPC Initiative](https://emshort.blog/2009/07/22/modeling-conversation-flow-types-of-npc-initiative/) (the first in a series of blog posts by Emily Short on designing interactive conversations)
+
+[The Ultimate Character Questionnaire](https://www.novel-software.com/theultimatecharacterquestionnaire)
 
 ## Text Generation
-Development Process for Storylet-based Interactive Fiction
-Generative works made with Tracery
-Language is a Virus (a collection of text generation tools and toys for writers)
+[Development Process for Storylet-based Interactive Fiction](https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/)
+
+[Generative works made with Tracery](https://tracery.io/)
+
+[Language is a Virus](http://www.languageisavirus.com/index.php) (a collection of text generation tools and toys for writers)
 
 ## Writing with AI
-How to write with Artificial Intelligence
-Expressive Intelligence Lab (USC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the tools section above) 
+[How to write with Artificial Intelligence](https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3)
+
+[Expressive Intelligence Studio](https://eis.ucsc.edu/) (UCSC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the tools section above) 
