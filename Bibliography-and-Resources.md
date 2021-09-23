@@ -60,6 +60,7 @@ Newitz, Annalee (2016) ‘Movie written by algorithm turns out to be hilarious a
 Persona 5 (2016) by Atlus [Game: PS3 & PS4] Japan: Atlus & Sony 
 
 Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. pp. 179–202.
+Poem Generator (2017) <https://www.poem-generator.org.uk/>
 
 Pseudavid (2018) ‘The Master of the Land: A Confession’, The Master of the Land Devlog. <https://pseudavid.itch.io/the-master-of-the-land/devlog/58608/the-master-of-the-land-a-confession> 
 
