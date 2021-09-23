@@ -157,11 +157,9 @@ The main issue here was that in allowing the poems greater variation and ambigui
 
 ***
 
->I stand.
-
->Blood freezes beneath my fingernails.
-
->My fear is a beating drum and you are its door. 
+>I stand.  
+>Blood freezes beneath my fingernails.  
+>My fear is a beating drum and you are its door.   
 
 Poem generated with A Weird Randomised Love (?) Poem, Clark (2021)
 
