@@ -17,7 +17,7 @@ Bilbrey, Katie (2018) ‘Our Precious Future’ in WattPad, Dec 2018. <https://w
 
 Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambridge, MA, USA: The MIT Press.
 
-Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208
+Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/abs/10.1145/3383668.3419913>
 
 Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).
 
@@ -83,7 +83,7 @@ Subject and Subjectivity (2017) by Quinn Kybartas & LabLabLab [Game: PC, Mac & W
 
 Thomét, Michael. (2018) Trice. [Code: Twine & Javascript] <https://github.com/incobalt/Trice>  
 
-Thorne, Sarah. (2020) ‘Hey Siri, Tell Me a Story: Digital Storytelling and AI Authorship’. Convergence: The International Journal of Research into New Media Technologies, April 2020. DOI.org (Crossref), doi:10.1177/1354856520913866. 1-16.
+Thorne, Sarah. (2020) ‘Hey Siri, Tell Me a Story: Digital Storytelling and AI Authorship’. Convergence: The International Journal of Research into New Media Technologies, April 2020. DOI.org (Crossref), [doi:10.1177/1354856520913866](https://journals.sagepub.com/doi/abs/10.1177/1354856520913866?journalCode=cona). 1-16.
 
 Todorovi, Vladimir. (2019) ‘Wandering Machines: Narrativity in Generative Art’. In Journal of Science and Technology in the Arts (11, 2) 50-58.
 
