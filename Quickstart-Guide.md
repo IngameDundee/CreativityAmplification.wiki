@@ -30,4 +30,4 @@ If you need more time with the tool, or now have additional thoughts, return to 
 If you just need to iterate, return to [Step 4](https://github.com/IngameDundee/CreativityAmplification/wiki/quickstart-guide#step-4) and refine your design.
 
 At any point: 
-Consult the Tool Kits or other documents for further information, particularly the [Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki#case-studies) and [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources). The [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary) contains definitions of words in **[blue bold](fakelink)** text.
+Consult the Toolkits or other documents for further information, particularly the [Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki#case-studies) and [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources). The [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary) contains definitions of words in **[blue bold](fakelink)** text.
