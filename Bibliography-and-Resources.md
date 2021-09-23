@@ -21,7 +21,9 @@ Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writer
 
 Clark, Lynda (2021) ‘Mechanical Oracles: Writing for Talking Machines’, MIX Conference. 27th June 2021. <https://www.youtube.com/watch?v=mkstioADojU> 
 
-Compton, Kate (2015) Tracery. [Code: JSON] < https://tracery.io/> 
+Clark, Lynda (2019) Elevenses with Eddie Murphy and Two Feuding Robots. [Game: Charisma AI, Web] <https://charisma.ai/play/806>
+
+Compton, Kate (2015) Tracery. [Code: JSON] <https://tracery.io/> 
 
 Compton, Kate (ND) Tutorial: Tracery. <http://www.crystalcodepalace.com/traceryTut.html> 
 
