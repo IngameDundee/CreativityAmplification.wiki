@@ -151,7 +151,7 @@ A very [short poetry generator](https://notagoth.itch.io/weird-poetry-generator)
 ### Evaluation
 I personally found Ink to be more straightforward for generation than Twine’s storylet system, as it allows a greater amount of authorial control (although accept that this may be off-putting for new users). 
 
-As I’m not a poet and have minimal knowledge of poetry, sticking to one kind of very short, minimalist poetry with no set rhyme scheme seemed like the most sensible approach. While I would never argue that the poems generated could be considered ‘good’ by any normal critical metric, I would suggest that they offer more variety of form and invite interpretation more readily from the reader than the poems from the example generator. 
+As I’m not a poet and have minimal knowledge of poetry, sticking to one kind of very short, minimalist poetry with no set rhyme scheme seemed like the most sensible approach. While I would never argue that the poems generated could be considered ‘good’ by any normal critical metric, I would suggest that they offer more variety of form and invite interpretation more readily from the reader than the poems from the [example generator](https://github.com/IngameDundee/CreativityAmplification/wiki/Text-Generation-Case-Studies#overview-4). 
 
 The main issue here was that in allowing the poems greater variation and ambiguity, many veered away from love and potentially towards horror, as in the example given below!
 
