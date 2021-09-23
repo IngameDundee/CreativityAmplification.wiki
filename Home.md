@@ -36,7 +36,7 @@ Experiments which specifically explore techniques and processes for writing with
 
 A glossary of terms used across the toolkits. **[Bold links](fakelink)** will take you to the definition of that word in the Glossary.
 
-# Quick Start Guide
+# Quickstart Guide
 
 A summary of the experimentation method used across the toolkits.
 
