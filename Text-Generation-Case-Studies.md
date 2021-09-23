@@ -130,32 +130,40 @@ Using different types of generation for different purposes to simulate grief, bo
 ### Overview
 Using a pre-defined framework, the user may choose keywords to [generate a poem](https://www.poem-generator.org.uk/love/), or use random generation. 
 
-Strengths
+### Strengths
 •	Very quick and easy to use
+
 •	No poetic ability is required
+
 •	Variety of generators can produce different types of poems
 
-Challenges
+### Challenges
 •	The framework of the love poem in particular means that the poems become very repetitive very quickly
+
 •	Often the descriptions are so random they make very little sense
 
-Design Constraints
+### Design Constraints
 The central constraint here was to test the affordances of Ink as a generator. However, based on the learning from the poem generator and previous experiments, it was decided that a non-rhyming, abstract poetic form would give the greatest freedom for creating interesting content. As with all the generators created, it needed to be easily expandable.
 
-Experiment
-A very short poetry generator was created that used Ink’s shuffle feature alongside nesting and diverts (having some random options divert to particular endings or other randomised sequences). 
+### Experiment
+A very [short poetry generator](https://notagoth.itch.io/weird-poetry-generator) was created that used Ink’s shuffle feature alongside nesting and diverts (having some random options divert to particular endings or other randomised sequences). 
 
-Evaluation
+### Evaluation
 I personally found Ink to be more straightforward for generation than Twine’s storylet system, as it allows a greater amount of authorial control (although accept that this may be off-putting for new users). 
 
 As I’m not a poet and have minimal knowledge of poetry, sticking to one kind of very short, minimalist poetry with no set rhyme scheme seemed like the most sensible approach. While I would never argue that the poems generated could be considered ‘good’ by any normal critical metric, I would suggest that they offer more variety of form and invite interpretation more readily from the reader than the poems from the example generator. 
 
 The main issue here was that in allowing the poems greater variation and ambiguity, many veered away from love and potentially towards horror, as in the example given below!
 
-I stand.
+***
+
+>I stand.
 Blood freezes beneath my fingernails.
 My fear is a beating drum and you are its door. 
+
 Poem generated with A Weird Randomised Love (?) Poem, Clark (2021)
+
+***
 
 
 
