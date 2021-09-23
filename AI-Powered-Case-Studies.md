@@ -96,26 +96,26 @@ Three characters living in a future where people sell their blood have an argume
 
 An AI trained on science fiction scripts was given a prompt to write its own. This was then edited and [filmed](https://www.youtube.com/watch?v=LY7x2Ihqjmc). 
 
-Strengths
+### Strengths
 •	Gives insight into the structure and key features of science fiction scripts in an innovative, unusual way
 •	Using the science fiction genre makes some of the more bizarre plot points more acceptable to the audience
 •	The original [AI-authored script](https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf) is also available, indicating the editing choices which were made.
 
-Challenges
+### Challenges
 •	Still essentially word salad throughout – the writers’ interpretations and actors’ performances are what make the film intriguing rather than the text itself.
 
-Design Constraints
+### Design Constraints
 (Constraints are described in more detail in the design document) The process must result in a multi-character free input game. The creator must collaborate with an AI in some way. The characters and the central ideas of the plot must be chosen by the AI. However, due to the lack of coherence in Sunspring it was decided the text would be human-authored.
 
-Experiment
-The initial phase involved brainstorming with the AI chatbot Mitsuku to develop a game concept. This was then recorded in a design document.
+### Experiment
+The initial phase involved brainstorming with the AI chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/) to develop a game concept. This was then recorded in a design document.
 
-Evaluation
+### Evaluation
 Brainstorming proved extremely difficult in some instances, since the bot was clearly designed to give non-committal responses. Paul Piwek provides some suggestions for approaching conversations with dialogue systems as ‘dialogue games’ in order to understand how they work and test their limits. While not always successful, developing and employing these strategies proved useful in a variety of ways. 
 
 ***
 
-**“Each dialogue participant needs a dialogue strategy.”**
+>“Each dialogue participant needs a dialogue strategy.”
 Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. p. 184.
 
 ***
