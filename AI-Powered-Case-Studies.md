@@ -9,11 +9,15 @@
 The player may access a map, an inventory of clues and a newspaper. The map and clue inventory are dynamically updated as the player progresses, the newspaper is for reference only. Most locations feature an image and audio clip which describes the scene, although it is possible to view transcripts of these in the investigation log.
 
 ### Strengths
+
 •	Gameplay is non-linear and exploratory retaining the feel of the source material.
+
 •	Use of Google Assistant as a platform rather than an integrated component makes for accessible play with various control options available.
 
 ### Challenges
-•	Hints are often given repeatedly, even after the related clue has already been obtained. This is in part inherited from the source material, but is magnified in a digital game with very broad objectives (e.g. find the killer, motives etc) and makes it difficult to maintain a sense of progress in spatial, gameplay and narrative terms. A more detailed investigation log could help with this. 
+
+•	Hints are often given repeatedly, even after the related clue has already been obtained. This is in part inherited from the source material, but is magnified in a digital game with very broad objectives (e.g. find the killer, motives etc) and makes it difficult to maintain a sense of progress in spatial, gameplay and narrative terms. A more detailed investigation log could help with this.
+ 
 •	There’s little in the way of introduction and those who are not adept Google Assistant users may struggle to even find help and hints. An initial tutorial scene, or help page with full command list could prove useful for beginner players.
 
 ### Design Constraints
@@ -33,12 +37,17 @@ The design method used to create Google Actions was a useful entry point for thi
 The AI handles all characters in [Restless](https://inthewalls.itch.io/restless), but is deployed in two different ways. The player-character, a ghost, uses the AI most directly, constructing highly contextual menu options on the fly. The characterisation of a spirit struggling to communicate is used to help disguise grammatical errors and logic mismatches. The other characters’ dialogue is made up of larger pre-authored (but still context dependent) chunks, and therefore less prone to error. 
 
 ### Strengths
+
 •	The mixture of techniques allows both freedom of player choice and coherence of narrative. 
+
 •	Offers varied replay experiences despite a relatively short play time. 
+
 •	Borrows effectively from the conventions of visual novels, while leveraging AI capabilities to increase complexity.
+
 •	‘Play’ arises from exploration of available conversational options – no prescribed goals or outcomes.
 
 ### Challenges
+
 •	UI took some trial and error to understand. Labels such as ‘Your Emotions’ and ‘Topics’ may have helped.
 
 ### Design Constraints
@@ -64,12 +73,17 @@ The player takes on the role of an art critic tasked with interviewing a sentien
 Galatea’s responses are all pre-authored, but the player will only see a tiny fraction of them in any one playthrough.
 
 ### Strengths
+
 •	A huge amount of player freedom and experimentation to discuss whatever topics they choose (to a point)
+
 •	Essentially a text adventure reframed as a conversation
+
 •	Great replay value
+
 •	Galatea has a strong personality
 
 ### Challenges
+
 •	Very code and text heavy – a huge amount of work for the creator, some of which can now be alleviated with AI-powered tools (e.g. mood tracking)
 
 ### Design Constraints
@@ -97,11 +111,15 @@ Three characters living in a future where people sell their blood have an argume
 An AI trained on science fiction scripts was given a prompt to write its own. This was then edited and [filmed](https://www.youtube.com/watch?v=LY7x2Ihqjmc). 
 
 ### Strengths
+
 •	Gives insight into the structure and key features of science fiction scripts in an innovative, unusual way
+
 •	Using the science fiction genre makes some of the more bizarre plot points more acceptable to the audience
+
 •	The original [AI-authored script](https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf) is also available, indicating the editing choices which were made.
 
 ### Challenges
+
 •	Still essentially word salad throughout – the writers’ interpretations and actors’ performances are what make the film intriguing rather than the text itself.
 
 ### Design Constraints
@@ -116,6 +134,7 @@ Brainstorming proved extremely difficult in some instances, since the bot was cl
 ***
 
 >“Each dialogue participant needs a dialogue strategy.”
+
 Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. p. 184.
 
 ***
@@ -131,17 +150,21 @@ Attempting to extract ideas from the bot became a creative act in itself, and th
 The characters interact with one another and the player, remembering key information such as the player’s name and keyword comments. 
 
 ### Strengths
+
 •	Framing narrative of a dating app well-suited to the format of the dialogue content
+
 •	Characters respond to one another and the player quickly but it’s possible to interrupt them, allowing different types of conversation to occur
+
 •	Charisma allows for the use of images which permits other forms of interaction and communication
 
 ### Challenges
+
 •	The majority of the conversation between the characters seems highly scripted – the player’s input only really affects one on one conversations
 
 ### Design Constraints
 Building on previous experiments, AI characters should interrupt the player and each other, sometimes talking amongst themselves and excluding the player.
 
-Key Charisma features such as key word recognition, story gating and character mood should be tested. 
+Key Charisma features such as key word recognition, story *[gating](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#gating)* and character mood should be tested. 
 
 ### Experiment
 The co-design document from the previous case study was used to create an outline script ready for implementation into the chosen engine. 
@@ -164,13 +187,18 @@ Another demo from Spirit AI’s development kit, Escape Plan shows Spirit AI wor
 The player is able to converse with the character, Kara, by typing responses and having her reply verbally in real time. 
 
 ### Strengths
+
 •	Despite the fact that Spirit is essentially stitching together syllables on the fly, Kara’s speech flows smoothly
+
 •	Spirit consults and utilises mood data with no appreciable dip in conversation speed
+
 •	There’s a clear difference in the tone of responses when Kara’s mood is set to ‘rude’ compared to ‘friendly’
+
 •	The various elements appear well-integrated
 
 ### Challenges 
 •	Dialogue is still largely scripted – there doesn’t appear to be much use of the fragment system in what is shown
+
 •	When the player repeatedly calls Kara ‘sexy’ the AI only appears to notice in the first instance, and subsequent repetitions don’t seem to affect responses or moods
 
 ### Design Constraints
