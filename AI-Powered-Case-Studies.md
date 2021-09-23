@@ -135,7 +135,7 @@ Brainstorming proved extremely difficult in some instances, since the bot was cl
 
 >“Each dialogue participant needs a dialogue strategy.”
 
-Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. p. 184.
+Paul Piwek (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. p. 184.
 
 ***
 
