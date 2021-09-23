@@ -23,7 +23,7 @@ Implement the draft narrative into your chosen system, again setting yourself a 
 # Step 7: 
 Review your prototype. Consider what worked well and what could be improved. Consider how well your drafting method suited the implementation phase.
  
-If it was a complete disaster, return to [Step 1](https://github.com/IngameDundee/CreativityAmplification/wiki/quickstart-guide/#step-1). 
+If it was a complete disaster, return to [Step 2](https://github.com/IngameDundee/CreativityAmplification/wiki/quickstart-guide/#step-2). 
 
 If you need more time with the tool, or now have additional thoughts, return to [Step 3](https://github.com/IngameDundee/CreativityAmplification/wiki/quickstart-guide/#step-3). 
 
