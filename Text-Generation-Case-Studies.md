@@ -119,7 +119,7 @@ The narrative is **[modular](https://github.com/IngameDundee/CreativityAmplifica
 The aim was to create something where randomisation supported the narrative without directing it entirely. It was decided there should be player choice, but narrative should be central. The techniques of randomisation and generation used should exemplify the themes of the plot.
 
 ### Experiment
-The story and generated functions were fully plotted via a [Google Jam board](https://jamboard.google.com/d/1Xg5gDh8ovwD_2Lwg_JfMLbaEAc29jkXQk-13GYkmTWY/edit?usp=sharing) (PDF version). The work was made in Twine with a mixture of randomly generated phrases, branching choices and conditional storylets within a linear narrative frame. The techniques used represented the random, surprising and changeable nature of grief, with different generative methods serving different purposes. 
+The [story](https://notagoth.itch.io/uncle) and generated functions were fully plotted via a [Google Jam board](https://jamboard.google.com/d/1Xg5gDh8ovwD_2Lwg_JfMLbaEAc29jkXQk-13GYkmTWY/edit?usp=sharing) (PDF version). The work was made in Twine with a mixture of randomly generated phrases, branching choices and conditional storylets within a linear narrative frame. The techniques used represented the random, surprising and changeable nature of grief, with different generative methods serving different purposes. 
 
 ### Evaluation
 Using different types of generation for different purposes to simulate grief, both from the perspective of someone grieving and someone attempting to support the bereaved. For example, the Uncle’s behaviours (the passage called "activity" in the code) cover a range of potential expressions of grief, from mindlessly trying to pass time, to organisational tasks associated with a loved one’s death, to trying to find reminders of the deceased. Using ‘display’ rather than ‘shuffle’ or a variable means they can be reused, and that the system does not record which actions have already been displayed. This means the Uncle may repeat behaviours, behave logically one day and strangely the next, and vice versa. The TV programmes and radio shows the player may choose to encounter are similarly randomised to create a sense of a world continuing around them, which may at times seem nonsensical. When combined with choices (and the withholding of choices) these methods help the reader to experience the bizarre and unsettling nature of supporting someone who is grieving. For a deeper analysis of these ideas, see the academic paper All the Small Things. 
@@ -158,12 +158,44 @@ The main issue here was that in allowing the poems greater variation and ambigui
 ***
 
 >I stand.
-Blood freezes beneath my fingernails.
-My fear is a beating drum and you are its door. 
+
+>Blood freezes beneath my fingernails.
+
+>My fear is a beating drum and you are its door. 
 
 Poem generated with A Weird Randomised Love (?) Poem, Clark (2021)
 
 ***
 
+# Case Study 6 – Ink (Generation with Narrative)
 
+## Example: Watch_Dogs Legion
+### Overview:   
+The player commands a team of hackers who undertake covert operations.
 
+Every character in the game is procedurally generated, and many can be recruited. They have friends and likes and dislikes which are updated dynamically according to player actions (for example, if a character is largely virtuous and they witness the player character committing a crime, their opinion of the player character will decline).
+
+### Strengths
+•	While many character traits (of both personality and appearance) are randomised, this is within a strict rule set to prevent any completely outlandish match ups (for example, a punk who works at the Bank of England)
+
+•	Replaying will always have the same basic storyline, but might have a different feel due to the team recruited and their individual traits
+
+•	Varied voices and ways of speaking helps create realistic characters
+
+### Challenges 
+•	Procedurally generated missions become quite repetitive quite quickly
+
+•	An enormous amount of work (both writing and systems design) has gone into this narrative, which is completely out of reach for most creators 
+
+### Design Constraints
+Building on lessons learned from both Woodland Wanderings and Uncle, the basic concept of Woodland Wanderings should be rebuilt in Ink. However, the work should contain more story, with a sense of continuity between locations and seasons. Generation should be a mixture of procedural and randomisation.
+
+### Experiment 
+The ink version of Woodland Wanderings, [Getting Back Out There](https://notagoth.itch.io/getting-back-out-there), uses the same basic framework, but animals are introduced which the player may see repeatedly. Choices are also consistent (the player can visit the same location each time) although the locations still change with the seasons and some elements are randomised.
+
+Due to the complexity of the system being created, Excel was used as the initial planning document, in order to create an ecosystem of animals and environments, plus some additional narrative moments.
+
+### Evaluation
+In order to create something with a story such as Uncle and the more complex system of generation behind it, it would likely be necessary to use both a detailed narrative plan and a system plan. However, as the story for Getting Back Out There, while more developed than Woodland Wanderings, remained relatively simple, the spreadsheet was sufficient for this particular project.
+
+Obviously Ubisoft levels of content variation aren’t possible, but the level of control over recorded variables and player selections offered by Ink makes it very easy to present content according to specific rules and conditions to aid both cohesion and variation. 
