@@ -1,7 +1,5 @@
 # Bibliography
 
-Bibliography
-
 The 3% Challenge (2019) Doppio Games Ltd [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
 
 Avery (2018) by MixedBag [Game: Mobile] Torino, Italy: IBM 
@@ -96,3 +94,44 @@ Vinge, Vernor (1993) ‘The Coming Technological Singularity: How to Survive in 
 
 Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 
+# Resources
+
+## Tools
+[Actions on Google](https://developers.google.com/assistant/conversational/quickstart)
+[Bitsy](https://ledoux.itch.io/bitsy)
+[Charisma AI](https://charisma.ai/)
+[Expressionist](https://github.com/james-owen-ryan/expressionist)
+[Ink](https://www.inklestudios.com/ink/web-tutorial/)
+[Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/) (now defunct, provided for reference only, please see Expressionist or Charisma as working alternatives)
+[StoryAssembler](https://github.com/LudoNarrative/StoryAssembler)
+[Text Synth](https://bellard.org/textsynth/)
+Tracery
+Trice
+Twine
+Write with Transformer
+
+## Inspiration
+AI Weirdness
+BBC Script Library
+Google’s AI writing experiments
+Project Gutenberg (free ebooks and web versions of out of copyright novels and essays)
+
+## Interactive Narrative (General)
+Emily Short’s Interactive Storytelling
+Hypertext Narratives
+Twine for Beginners
+
+## Characters and Personas
+Character Profile: A Guide and Template
+Conversation Design Process – Create a Persona
+Modeling Conversation Flow: Types of NPC Initiative (the first in a series of blog posts by Emily Short on designing interactive conversations)
+The Ultimate Character Questionnaire
+
+## Text Generation
+Development Process for Storylet-based Interactive Fiction
+Generative works made with Tracery
+Language is a Virus (a collection of text generation tools and toys for writers)
+
+## Writing with AI
+How to write with Artificial Intelligence
+Expressive Intelligence Lab (USC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the tools section above) 
