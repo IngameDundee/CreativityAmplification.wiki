@@ -65,7 +65,7 @@ Pseudavid (2018) ‘The Master of the Land: A Confession’, The Master of the L
 
 Restless (2018) by Emily Short & Tea Powered Games [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
 
-Salter, Anastasia and Stuart Moulthrop (2021), Twining: A Critical and Creative Approach to Hypertext Narratives. Amhurst, Massachusetts: Amhurst College Press <doi.org/10.3998/mpub.12255695>  
+Salter, Anastasia and Stuart Moulthrop (2021), Twining: A Critical and Creative Approach to Hypertext Narratives. Amhurst, Massachusetts: Amhurst College Press <https://doi.org/10.3998/mpub.12255695>  
 
 Shane, Janelle (2020) AI Weirdness. <https://aiweirdness.com/>  
 
