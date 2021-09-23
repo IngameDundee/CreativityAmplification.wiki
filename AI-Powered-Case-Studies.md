@@ -164,7 +164,7 @@ The characters interact with one another and the player, remembering key informa
 ### Design Constraints
 Building on previous experiments, AI characters should interrupt the player and each other, sometimes talking amongst themselves and excluding the player.
 
-Key Charisma features such as key word recognition, story *[gating](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#gating)* and character mood should be tested. 
+Key Charisma features such as key word recognition, story **[gating](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#gating)** and character mood should be tested. 
 
 ### Experiment
 The co-design document from the previous case study was used to create an outline script ready for implementation into the chosen engine. 
