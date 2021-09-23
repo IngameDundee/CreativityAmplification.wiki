@@ -157,4 +157,4 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 ## Writing with AI
 [How to write with Artificial Intelligence](https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3)
 
-[Expressive Intelligence Studio](https://eis.ucsc.edu/) (UCSC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the tools section above) 
+[Expressive Intelligence Studio](https://eis.ucsc.edu/) (UCSC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the [tools](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#tools) section above) 
