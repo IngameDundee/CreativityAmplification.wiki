@@ -15,11 +15,13 @@ Bilbrey, Katie (2018) ‘Our Precious Future’ in WattPad, Dec 2018. <https://w
 
 Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambridge, MA, USA: The MIT Press.
 
-Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/abs/10.1145/3383668.3419913>
+Clark, Lynda (2021) ‘A Weird Randomised Love (?) Poem’ [Game: Ink, Web] <https://notagoth.itch.io/weird-poetry-generator>
 
-Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7). (Forthcoming)
+Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).
 
 Clark, Lynda (2021) ‘Mechanical Oracles: Writing for Talking Machines’, MIX Conference. 27th June 2021. <https://www.youtube.com/watch?v=mkstioADojU> 
+
+Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/10.1145/3383668.3419913>
 
 Clark, Lynda (2019) Elevenses with Eddie Murphy and Two Feuding Robots. [Game: Charisma AI, Web] <https://charisma.ai/play/806>
 
