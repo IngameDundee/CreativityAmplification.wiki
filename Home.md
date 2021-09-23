@@ -26,7 +26,7 @@ Full list of and links to all works cited, plus additional sites and resources w
 # Case Studies
 Experiments undertaken during the development of this toolkit, with explanations of processes, plus example documents and interactive works.
 
-## AI-Powered Case Studies
+## [AI-Powered Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies)
 Experiments which specifically explore techniques and processes for writing with and for AI-powered technologies. 
 
 ## Text Generation Case Studies
