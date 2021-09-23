@@ -1,5 +1,5 @@
 (For an outline of the full design process used in all Case Study experiments, see the Quickstart Guide).
-(Please note – since completion of this toolkit, Spirit AI's Character Engine has been retired. However, the techniques used could be applied to another AI system, such as Charisma, and its underlying engine, [Expressionist](https://github.com/james-owen-ryan/expressionist), remains available).
+(Please note – since completion of this toolkit, Spirit AI's Character Engine has been retired. However, the techniques used could be applied to another AI system, such as [Charisma](https://charisma.ai/), and its underlying engine, [Expressionist](https://github.com/james-owen-ryan/expressionist), remains available).
 # Case Study 1 - Google Assistant
 ## Example: Sherlock Holmes Mysteries
 
