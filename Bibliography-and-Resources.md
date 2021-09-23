@@ -98,12 +98,19 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 
 ## Tools
 [Actions on Google](https://developers.google.com/assistant/conversational/quickstart)
+
 [Bitsy](https://ledoux.itch.io/bitsy)
+
 [Charisma AI](https://charisma.ai/)
+
 [Expressionist](https://github.com/james-owen-ryan/expressionist)
+
 [Ink](https://www.inklestudios.com/ink/web-tutorial/)
+
 [Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/) (now defunct, provided for reference only, please see Expressionist or Charisma as working alternatives)
+
 [StoryAssembler](https://github.com/LudoNarrative/StoryAssembler)
+
 [Text Synth](https://bellard.org/textsynth/)
 Tracery
 Trice
