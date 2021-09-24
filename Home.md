@@ -29,7 +29,7 @@ Experiments undertaken during the development of this toolkit, with explanations
 ## [AI-Powered Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies)
 Experiments which specifically explore techniques and processes for writing with and for AI-powered technologies. 
 
-## Text Generation Case Studies
+## [Text Generation Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Text-Generation-Case-Studies)
 Experiments which specifically explore techniques and processes for writing with and for text generation technologies.
 
 # [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/)
