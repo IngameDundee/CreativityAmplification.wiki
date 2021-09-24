@@ -15,6 +15,10 @@ Bilbrey, Katie (2018) ‘Our Precious Future’ in WattPad, Dec 2018. <https://w
 
 Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambridge, MA, USA: The MIT Press.
 
+Clark, Lynda (2021) 'Getting Back Out There'. [Game: Ink, Web] <https://notagoth.itch.io/getting-back-out-there?secret=CRQMLoRdgnQvqFsjR9dRanKkww> (Currently unreleased)
+
+Clark, Lynda (2021) 'Uncle'. [Game: Twine Harlowe, Web] <https://notagoth.itch.io/uncle>
+
 Clark, Lynda (2021) ‘A Weird Randomised Love (?) Poem’ [Game: Ink, Web] <https://notagoth.itch.io/weird-poetry-generator>
 
 Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).
