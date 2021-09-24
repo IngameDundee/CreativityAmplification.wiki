@@ -1,4 +1,4 @@
-# 1. Introduction
+# 1 Introduction
 
 This toolkit is intended for writers who have never worked with text generators but are curious as to how they might be applied to their work or benefit their writing. The guide assumes no previous knowledge of text generation or coding. However, it attempts to be low code rather than no code and assumes a basic understanding of common interactive fiction (IF) authoring tools such as [Bitsy](https://ledoux.itch.io/bitsy), [Twine](https://twinery.org/) (Harlowe) and [Ink](https://www.inklestudios.com/ink/web-tutorial/). Users of this toolkit may want to familiarise themselves with at least one of these tools prior to commencing.
 
@@ -36,7 +36,7 @@ A brief overview of the researcher and research behind this toolkit.
 *[Text Generation Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Text-Generation-Case-Studies)*
 Case studies of some text generation experiments undertaken during the development of this toolkit.
 
-# 2. What is a Text Generator and Why Use One?
+# 2 What is a Text Generator and Why Use One?
 
 Text generation is a broad umbrella term for lots of different methods of creating texts using rule systems. Some of the AI-assisted writing discussed in the Writing With and Writing For AI Toolkits might be considered forms of text generation, but so too could the novelist William Burrough’s ‘cut-up’ technique which involved chopping up magazine articles, book pages and the like, and reconfiguring them into new stories. 
 
