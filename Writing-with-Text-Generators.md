@@ -4,7 +4,7 @@ This toolkit is intended for writers who have never worked with text generators 
 
 The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of some of the potential applications of text generation in relation to creative writing and/or interactive narrative. You can find a PDF version of this document for your reference here. 
 
-## 1.1 Using InGAME Toolkits
+## 1.1 Using [InGAME](https://www.innovationforgames.com/) Toolkits
 
 The remainder of this guide includes 3 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These additions can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. **[Bold links](fakelink)** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
