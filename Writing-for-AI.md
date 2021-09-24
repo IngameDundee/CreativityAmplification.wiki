@@ -1,0 +1,172 @@
+An introductory guide for game writers and makers.
+
+# 1 Introduction
+This toolkit is intended for aspiring games writers and makers. The guide assumes some level of technical understanding and a grasp of the fundamentals of writing in general and for interactive formats in particular, but is aimed at writers with limited or no coding knowledge. 
+
+The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of this fascinating emerging form of interactive writing. The main focus here is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
+
+Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be interested in the Toolkit Writing with AI. 
+
+## 1.1	Using InGAME Toolkits
+The remainder of this guide includes 4 main sections, plus a series of additional documents which make up the toolkit. These documents can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. **[Links in bold](fakelink)** are defined in the Glossary. If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
+
+### 1.1.1 In this Wiki
+Section 2 
+Describes what the guide means by an **[AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#ai)**-powered narrative and offers some examples to read and play, plus overviews of different approaches, and links to and descriptions of a variety of potential tools.
+
+Section 3
+Looks at some of the steps you might take before creating your own AI narrative: finding relevant examples, approaches and tools, and undertaking some exercises to familiarise yourself with these tools to ensure you have made the right choice.
+
+Section 4
+Considers a potential writing process for working through an initial draft of an AI conversational narrative from initial concept to early iterations.
+
+Section 5
+Draws together the main points from the previous sections and suggests possible next steps.
+
+### 1.1.2 Additional Documents
+*[AI-Powered Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies)*
+Provides case studies of experimental games created during development of the Writing with and Writing for AI Toolkits, for reference purposes.
+
+*[Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide)*
+Gives a quick overview of the design process used across the Toolkits (and is essentially the TLDR version of this document, particularly section 3).
+
+*[Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)*
+Provides a full reference list and links to all works cited in this and other toolkits, plus additional sites and resources which may be useful.
+
+*[Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary)*
+Provides a full glossary of terms used across all toolkits.
+
+*[Background Information](https://github.com/IngameDundee/CreativityAmplification#background)*
+Gives a brief overview of the research behind this and other toolkits and the background of the researcher who undertook it. 
+
+# 2. What is an AI-powered Narrative and Why Make One?
+In the context of this document, 'AI-powered narrative' refers to any interactive story where AI is used to control the flow of information provided to the player. The AI may handle complex character information including personality traits and moods, context-dependent dialogue options, more general variables regarding the current state of the story world, or some combination of these elements. 
+
+Using AI in this way allows you to make highly replayable stories without having to manually author huge amounts of text. AI-powered characters can also be more responsive to players and the world state of your game. 
+
+## 2.1 Examples 
+This section provides a few examples which use different AI technologies in different ways to tell stories. These examples are all free to download at time of writing. 
+
+### 2.1.1 Avery
+*[Avery](http://mixedbag.it/portfolio/avry/)*
+
+*Format:* Mobile 
+
+*AI System:* IBM Watson
+
+*Developer(s):* IBM & MixedBag
+
+*Premise:* 
+In a future where humans are able to fuse with AIs via brain implants, titular AI Avery falls in love with her human ‘host’, Morgan, a romance which is considered taboo. The player encounters Avery when her memory files have been corrupted and she can recall only her relationship with Morgan and his subsequent disappearance. 
+
+*Approach:* 
+By chatting to Avery, the player unlocks memory files which help Avery piece together what happened and locate Morgan. While Avery technically uses freeform text entry, the player is encouraged to respond directly to leading questions, and via inputting highlighted keywords. This results in a linear narrative. The story is told through a variety of audio and image files, as well as direct conversation with Avery, but text-only options are provided too to aid accessibility. The game contains no fail states as such, although Avery may return that she has not understood an input, or that it is incorrect or irrelevant.
+
+### 2.1.2 Restless
+*[Restless](https://inthewalls.itch.io/restless)*
+
+*Format:*
+Mac/PC (Unity)
+
+*AI System:* 
+Spirit AI Character Engine
+
+*Developer(s):*
+Emily Short & Tea-Powered Games
+
+*Premise:*
+The player takes on the role of a ghost haunting the apartment of a young woman called Sylvie. They may befriend or frighten her (and potentially also her girlfriend, Anna).
+
+*Approach:*
+Free-form and non-linear. There is a rough timeline of events that mostly happen every playthrough, although how they occur can vary depending on the player’s interactions with Sylvie. The menu of player dialogue options is generated on the fly and can be altered by changing the player-character’s mood. Multiple moods can be selected at once, generating different menu options. Keywords can also be discovered and pursued as topics of conversation. There are multiple endings and pathways through the narrative. There are no fail states.
+
+### 2.1.3. The 3% Challenge
+*[The 3% Challenge](https://doppio.games/three-percent)*
+
+*Format:* 
+Mobile/Amazon Alexa/Google Assistant
+
+*AI System:* 
+Amazon Alexa/Google Assistant
+
+*Developer(s):* 
+Doppio Games
+
+*Premise:*
+A prequel to the Netflix television series 3%. A sci-fi thriller in which twenty-year olds must undertake ‘The Process’ an experiment which determines who is worthy of leaving their impoverished homes behind and beginning a new life in a wealthy utopia. 
+
+*Approach:*
+The AI voice assistant handles spoken or typed player input and NPCs respond accordingly. Players are often unwittingly making decisions about who to form alliances with simply through speaking to one character rather than another, or siding with one over another during an argument. There are various puzzles and challenges relating to listening to sounds or memorising sequences, and these can be failed resulting in game over. 
+
+## 2.2	Approaches
+As you can see from these examples, there’s no single approach to writing an AI-powered narrative. The AI may handle the behaviours of a single character (as in Avery), or multiple characters (as in Restless), or it may act as the overall framing system which controls the delivery of all elements of story and gameplay (as in The 3% Challenge).
+
+The story may be fairly linear, with the overall narrative remaining broadly the same regardless of player inputs, or the way the player interacts with the characters may have an impact on how things turn out, with multiple possible endings and pathways. Players may choose pre-defined options to respond or the game may allow free-form text entry. 
+
+The game may record a large amount of information about the player’s responses, or it may only react to the most recently entered phrase. In order to create more tailored outputs, the game may have specific pre-authored responses relating to specific keywords, or it may generate responses according to what it knows about the player and game-world. The former is more labour intensive, but is more likely to give coherent responses, the latter makes it easier to generate larger volumes of content, but is more prone to incoherence and unexpected behaviours. Most games attempt to blend both techniques to some degree for the best results. 
+
+## 2.3	Potential Tools
+This section provides a non-exhaustive list of potential tools for creating AI-powered narratives, and describes some of their features in order to help you decide which might be most suited to your needs.
+
+### 2.3.1	Charisma AI
+Charisma AI is a tool for creating AI-powered interactive comics which are published via its mobile app. It allows writers with no coding experience to create stories with artwork and audio using a simple visual interface. 
+It’s well-suited to narratives with multiple characters as any number of non-player characters can be created to interact with each other and the player.
+
+*[Charisma AI](https://charisma.ai/)* 
+
+*Output Format:* Mobile app
+
+*Author Interface:*
+
+•	Visual – narrative is created through linked Player and Character nodes  
+
+•	6 player intent pre-sets (thumbs up, thumbs down, don’t care, confused, compliment, insult) to help recognise & respond appropriately to player input 
+
+•	5 pairs of opposing character moods (sad/happy; calm/angry; untrusting/trusting; impatient/patient; brave/scared) which can be adjusted on sliding scales to adjust responses
+
+•	Categories to handle synonyms for key words or groups of potential related inputs
+ 
+•	Memories and gates to record variables (string, Boolean and numeric) and control narrative branches
+ 
+•	Character creation tools allows creation of cartoon avatars for in game characters
+
+•	Media tool allows usage of pre-existing backgrounds and audio, plus upload of new items
+ 
+*Player Interface:*
+
+•	Natural language text entry, with text to speech capability
+
+*Support:*
+
+•	Discord server
+
+•	Detailed sample and quick start template
+ 
+•	Full documentation
+ 
+•	Tutorial videos
+
+### 2.3.2 Actions on Google
+Google Actions is a development tool for creating conversational games and narratives for Google Assistant. It requires at least intermediate understanding of JSON in order to properly understand its processes, although a writer working with development team support would probably manage with only rudimentary JSON knowledge. While this may prove challenging for individuals or freelancers, the enormous install base of potential users with Google Assistant on their phones could make for a good opportunity for the right team. 
+
+Actions on Google:
+https://developers.google.com/assistant/conversational/quickstart 
+
+
+Output format: Google Assistant (mobile phone/PC/mac)
+
+Author Interface:
+•	Split across 3 platforms, the Action console & the Dialogflow console (both online menu-based systems) and Firebase (a downloadable command line tool which handles the code for the project)
+•	Recently updated (2020) to include a visualisation tool which aids with conversation flow design and simplifies and consolidates some of the JSON elements allowing for code edits within the one interface 
+•	Includes a testing environment and debugging tools
+
+Player Interface:
+•	Natural language (voice-controlled or text entry), menu-based or a mix of these
+•	Chip functionality (text prompts)
+•	Carousel functionality (image prompts)
+
+Support:
+•	Templates are available for common features
+•	Detailed online tutorials on a wide range of topics
+
+
