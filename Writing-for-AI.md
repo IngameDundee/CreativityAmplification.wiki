@@ -177,8 +177,7 @@ Google Actions is a development tool for creating conversational games and narra
 ### 2.3.3 Spirit AI Character Engine 
 Spirit AI’s Character Engine (CE) was a tool aimed at writers with a good understanding of conversational narrative and logic. It could be integrated into games made with Unreal and Unity to handle dialogue options and character personality. It had no standalone output formats, but came with templates that would allow solo developers to create simple Unity scenes. As of 2021, it has ceased development and is no longer available to download. It is included in this document for reference only. For those interested in a tool of this kind, CE’s base authoring tool, [Expressionist](https://github.com/james-owen-ryan/expressionist) is still available.
 
-[Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/)
-
+*[Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/)*
 
 *Output format:* Unity/Unreal for Mac, PC or console. No mobile support.
 
@@ -319,5 +318,36 @@ As the name suggests, Persona Creation involves developing a [Persona](https://g
 Conversation Flow is a catchall term for how a typical conversation with an AI character might play out. Again, [Google have a variety of resources](https://designguidelines.withgoogle.com/conversation/conversation-design-process/write-sample-dialogs.html) for designing conversation flows, many of which involve creating simple flow diagrams. These diagrams are useful for getting a sense of how your story might run from beginning to end. The main drawback here is that these flows often only include best- or worst-case scenarios (e.g. the player fully co-operating, or attempting to totally de-rail the narrative) and therefore you may find some blind spots or gaps when moving to the implementation phase, particularly if you are using a lot of branching choices. However, this needn’t be a problem as long as you are aware when implementing. Examples are also usually geared towards commerce rather than narrative, so additional examples from non-AI videogames may be of use here. (See [both sets of Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki#case-studies) for more).
 
 ### 4.1.3. Method 3: Draft Database
-Many narrative designers in the games industry spend far more time writing in Excel spreadsheets than expected. Depending on the nature of your story, an Excel spreadsheet can be very useful for drafting your AI-powered narrative as you can use it to start building a database of the [knowledge model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#knowledge-model) your AI character(s) will need to have. An example Excel database is given in the AI-powered Case Studies PDF and in the Github repository. This method may be more useful in stories where the main focus of the narrative is uncovering a mystery or finding out more about the story’s world, inhabitants and events.
+Many narrative designers in the games industry spend far more time writing in Excel spreadsheets than expected. Depending on the nature of your story, an Excel spreadsheet can be very useful for drafting your AI-powered narrative as you can use it to start building a database of the **[knowledge model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#knowledge-model)** your AI character(s) will need to have. An example Excel database is given in the AI-powered Case Studies PDF and in the Github repository. This method may be more useful in stories where the main focus of the narrative is uncovering a mystery or finding out more about the story’s world, inhabitants and events.
 
+## 4.2 Prototyping
+Prototyping may be considered another form of drafting. The key difference between the drafts in the previous section and the prototypes described below is that the latter result in a playable piece. You may wish to expand one of your earlier experimental pieces to create your prototype. 
+
+### 4.2.1 Twine Prototyping
+If you began creating a Conversation Flow diagram for your AI-powered game, you may have found yourself wishing you could add more complexity to the branching, or perhaps include some conditional variables. 
+
+Prototyping in [Twine](http://twinery.org/) serves a dual purpose. It allows you to expand your flow diagram quickly and provides a clear visual representation of it which is easy to edit. Twine also allows you to create a playable approximation of the final experience without committing large amounts of development time. Obviously, it does not have the level of complexity and power available in an AI-powered system, but it will allow you to present beta testers with an approximation of the experience you hope to achieve. You’ll also be able to gauge their reaction to both the writing and the overall narratives and make adjustments before implementing into the system you’re actually using.
+
+### 4.2.2 In-Tool Prototyping
+Sooner or later you’ll need to start adding your work into the actual tool you’ve chosen for your project. This is where having done some initial experiments or other drafting will come in very useful. 
+
+The main thing to remember is that at this stage, you are simply trying to get the main structures of your story and characters in place. Test often, and get beta testers involved as soon as you have a version which is playable from start to finish. It’s tempting to try to polish everything before letting others play, but as with all interactive works, watching someone who isn’t as familiar with it as you will provide invaluable feedback, even if their comments aren’t particularly helpful. They may suggest changes and improvements you are already intending, but they’re also likely to highlight conversation pathways you haven’t thought of or find unexpected issues, even if it is through their actions, rather than their feedback.
+
+## 4.3 Implementing and Iterating
+Once you have a fully playable prototype from beginning to end, the process is really no different to any other game develop cycle – continue to play and improve your piece. Accidentally saving over your current draft could cause problems or loss of work (and with autosave functions in some of the tools, it’s easily done). Therefore if you aren’t already used to working with a versioning tool such as [Perforce](https://www.perforce.com/products/helix-core/free-version-control) or Github, you should consider making use of one. Github is a good starting place for complete beginners. 
+
+## 4.4 Key Takeaways
+In the AI-Powered Case Studies, you’ll find examples of all of these various processes. However, for convenience, here are a few of the main points to remember:
+
+•	Be aware of the technological limitations of the tools and systems you are using and build those limitations into your narrative design
+
+•	When choosing keywords, consider not only what they are, but how they might be used – do they have dual meanings? If the player uses a synonym, could it accidentally trigger a different part of the narrative?
+
+•	Bear in mind that audiences are often eager to interact with machines and will assume additional intent and personality if you give them enough to go on
+
+# 5 Conclusions
+This toolkit began with considering what AI technologies are, what they can do and whether they are relevant to your project. In order to help you decide, it provided some examples of AI-driven games, and a framework for analysing them in order to help drive your own project forwards. It provided some suggestions for AI-powered tools, systems you could use, and some experiments for getting to grips with those tools (and any others you may find). Finally, it suggested some processes and techniques for the actual business of writing your AI-powered narrative. 
+
+Other areas of the wiki (particularly the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)) contain further reading which may be useful. If you’re particularly interested in writing, the toolkits Writing with AI and [Writing with Text Generators](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators) may also be of interest.
+
+Good luck with your AI-powered project!
