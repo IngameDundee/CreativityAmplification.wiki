@@ -38,5 +38,5 @@ A glossary of terms used across the toolkits. **[Bold links](fakelink)** will ta
 
 # [Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide)
 
-A summary of the experimentation method used across the toolkits.
+A summary of the experimentation method used across the toolkits that will allow you to get to grips with a new creative tool or technology quickly.
 
