@@ -6,7 +6,7 @@ This wiki aims to explain and organise the contents of the [Creativity Amplifica
 
 These toolkits are intended for aspiring games writers and makers. They assume some level of technical understanding and a grasp of the fundamentals of writing in general and for interactive formats in particular, but are primarily aimed at writers with limited or no coding knowledge. The approaches outlined in these guides are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of writing tools and technologies.
 
-## Writing for AI
+## [Writing for AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI)
 
 The main focus of this toolkit is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
 Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be more interested in the toolkit [Writing with AI](https://github.com/IngameDundee/CreativityAmplification/wiki#writing-for-ai). 
