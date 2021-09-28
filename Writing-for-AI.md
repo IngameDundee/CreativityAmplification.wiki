@@ -1,43 +1,43 @@
-An introductory guide for game writers and makers.
+An introductory guide for game writers and makers. PDF version available [here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Writing%20for%20AI.pdf).
 
 # 1 Introduction
 This toolkit is intended for aspiring games writers and makers. The guide assumes some level of technical understanding and a grasp of the fundamentals of writing in general and for interactive formats in particular, but is aimed at writers with limited or no coding knowledge. 
 
 The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of this fascinating emerging form of interactive writing. The main focus here is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
 
-Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be interested in the Toolkit Writing with AI. 
+Writers who do not work or intend to work within games but are nevertheless interested in AI technologies may be interested in the Toolkit [Writing with AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-AI). 
 
-## 1.1	Using InGAME Toolkits
-The remainder of this guide includes 4 main sections, plus a series of additional documents which make up the toolkit. These documents can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. **[Links in bold](fakelink)** are defined in the Glossary. If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
+## 1.1	Using [InGAME](https://www.innovationforgames.com/) Toolkits
+The remainder of this guide includes 4 main sections, plus a series of additional documents which make up the toolkit. These documents can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. Downloadable PDFs of all documents are available via the [Github file structure](https://github.com/IngameDundee/CreativityAmplification). **[Links in bold](fakelink)** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
 ### 1.1.1 In this Wiki
-Section 2 
+[Section 2](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#2-what-is-an-ai-powered-narrative-and-why-make-one) 
 Describes what the guide means by an **[AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#ai)**-powered narrative and offers some examples to read and play, plus overviews of different approaches, and links to and descriptions of a variety of potential tools.
 
-Section 3
+[Section 3](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#3-experiments-and-exercises)
 Looks at some of the steps you might take before creating your own AI narrative: finding relevant examples, approaches and tools, and undertaking some exercises to familiarise yourself with these tools to ensure you have made the right choice.
 
-Section 4
+[Section 4](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#4-writing-process)
 Considers a potential writing process for working through an initial draft of an AI conversational narrative from initial concept to early iterations.
 
-Section 5
+[Section 5](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#5-conclusions)
 Draws together the main points from the previous sections and suggests possible next steps.
 
 ### 1.1.2 Additional Documents
 *[AI-Powered Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies)*
-Provides case studies of experimental games created during development of the Writing with and Writing for AI Toolkits, for reference purposes.
+Provides [case studies](https://github.com/IngameDundee/CreativityAmplification/tree/main/Case_Studies) of [experimental games](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects) created during development of the Writing with and Writing for AI Toolkits, for reference purposes.
 
 *[Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide)*
-Gives a quick overview of the design process used across the Toolkits (and is essentially the TLDR version of this document, particularly section 3).
+Gives a quick overview of the design process used across the Toolkits (and is essentially the **[TLDR](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#tldr)** version of this document, particularly [section 3]((https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#3-experiments-and-exercises))).
 
 *[Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)*
-Provides a full reference list and links to all works cited in this and other toolkits, plus additional sites and resources which may be useful.
+Provides a full [reference list](https://github.com/IngameDundee/CreativityAmplification/tree/main/Toolkits/Additional_Documentation) and links to all works cited in this and other toolkits, plus additional sites and resources which may be useful.
 
 *[Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary)*
-Provides a full glossary of terms used across all toolkits.
+Provides a full [glossary](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Additional_Documentation/Glossary.pdf) of terms used across all toolkits.
 
 *[Background Information](https://github.com/IngameDundee/CreativityAmplification#background)*
-Gives a brief overview of the research behind this and other toolkits and the background of the researcher who undertook it. 
+Gives a [brief overview of the research](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Additional_Documentation/Background%20Information.pdf) behind this and other toolkits and the background of the researcher who undertook it. 
 
 # 2. What is an AI-powered Narrative and Why Make One?
 In the context of this document, 'AI-powered narrative' refers to any interactive story where AI is used to control the flow of information provided to the player. The AI may handle complex character information including personality traits and moods, context-dependent dialogue options, more general variables regarding the current state of the story world, or some combination of these elements. 
@@ -52,7 +52,7 @@ This section provides a few examples which use different AI technologies in diff
 
 *Format:* Mobile 
 
-*AI System:* IBM Watson
+*AI System:* [IBM Watson](https://www.ibm.com/uk-en/watson)
 
 *Developer(s):* IBM & MixedBag
 
@@ -96,10 +96,10 @@ Doppio Games
 A prequel to the Netflix television series 3%. A sci-fi thriller in which twenty-year olds must undertake ‘The Process’ an experiment which determines who is worthy of leaving their impoverished homes behind and beginning a new life in a wealthy utopia. 
 
 *Approach:*
-The AI voice assistant handles spoken or typed player input and NPCs respond accordingly. Players are often unwittingly making decisions about who to form alliances with simply through speaking to one character rather than another, or siding with one over another during an argument. There are various puzzles and challenges relating to listening to sounds or memorising sequences, and these can be failed resulting in game over. 
+The AI voice assistant handles spoken or typed player input and NPCs respond accordingly. Players often unwittingly make decisions about who to form alliances with simply through speaking to one character rather than another, or siding with one over another during an argument. There are various puzzles and challenges relating to listening to sounds or memorising sequences, and these can be failed resulting in game over. 
 
 ## 2.2	Approaches
-As you can see from these examples, there’s no single approach to writing an AI-powered narrative. The AI may handle the behaviours of a single character (as in Avery), or multiple characters (as in Restless), or it may act as the overall framing system which controls the delivery of all elements of story and gameplay (as in The 3% Challenge).
+As you can see from these examples, there’s no single approach to writing an AI-powered narrative. The AI may handle the behaviours of a single character (as in [Avery](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#211-avery)), or multiple characters (as in [Restless](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#212-restless)), or it may act as the overall framing system which controls the delivery of all elements of story and gameplay (as in [The 3% Challenge](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#213-the-3-challenge)).
 
 The story may be fairly linear, with the overall narrative remaining broadly the same regardless of player inputs, or the way the player interacts with the characters may have an impact on how things turn out, with multiple possible endings and pathways. Players may choose pre-defined options to respond or the game may allow free-form text entry. 
 
@@ -208,7 +208,7 @@ Obviously there’s a huge amount of variation between types of AI narrative in 
 A good way to get started with any project is to look at some existing examples and consider how similar or different you’d like your own project to be. Below, we work through the methodology provided in the Quickstart Guide step by step.
 
 ### 3.1.1. Exercise 1 – Reviewing with Purpose
-Find some AI-powered narratives either using an internet search, the ‘inspiration’ section of the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#inspiration) or the examples provided in section 2.1. Once you’ve found at least two that interest you, play through to get an initial impression, then consider the questions below:
+Find some AI-powered narratives either using an internet search, the ‘inspiration’ section of the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#inspiration) or the examples provided in [section 2.1](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#21-examples). Once you’ve found at least two that interest you, play through to get an initial impression, then consider the questions below:
 
 **What was the AI-powered character like?**
  
@@ -227,7 +227,7 @@ In answering these brief questions, you should now have some idea of features th
 You may also want to compare some of the games to see whether some solved the same problems in different ways, or handled different elements better or worse than one another. 
 
 ## 3.2 Selecting Tools
-There are two potential routes to selecting an appropriate tool. One is to review the needs of your project and select accordingly. Another is to experiment with several tools (see section 3.3), choose the one you are most comfortable with, and design your project with that in mind. 
+There are two potential routes to selecting an appropriate tool. One is to review the needs of your project and select accordingly. Another is to experiment with several tools (see [section 3.3](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#33-experimentation)), choose the one you are most comfortable with, and design your project with that in mind. 
 
 ***
 
@@ -240,7 +240,7 @@ Patricia D. Stokes (2006) Creativity From Constraints: The Psychology of Breakth
 ### 3.2.1 Exercise 2 – Designing by Constraint
 Setting **[constraints](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#constraints)** can be a useful way to move forward with design, limit scope, choose an appropriate tool, and come up with creative ideas and solutions, rather than merely repeating what you’ve seen before. 
 
-If you’ve completed Exercise 1, or have already started thinking about how you might want to use AI within your game, you may have some constraints in mind. 
+If you’ve completed [Exercise 1](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#311-exercise-1--reviewing-with-purpose), or have already started thinking about how you might want to use AI within your game, you may have some constraints in mind. 
 
 **Example constraints:**
 
@@ -274,7 +274,7 @@ In order to ensure your experiment provides sufficient information, you should s
 **How long am I prepared/able to spend?** Your experiment should be as short as is possible. Remember it is for learning purposes, and therefore does not require polish.
 
 **What story am I going to tell?**
-Rather than spending a great deal of time labouring over details, it is more efficient to use the concept you designed in Exercise 2 (which will also allow you to evaluate it), use a well-known story such as a fairy tale, or adapt an existing story or game. This will prevent you from getting bogged down in narrative detail, but will still allow you to gauge how well the tool allows you to communicate a story.
+Rather than spending a great deal of time labouring over details, it is more efficient to use the concept you designed in [Exercise 2](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#321-exercise-2--designing-by-constraint) (which will also allow you to evaluate it), use a well-known story such as a fairy tale, or adapt an existing story or game. This will prevent you from getting bogged down in narrative detail, but will still allow you to gauge how well the tool allows you to communicate a story.
 
 ### 3.3.2 Exercise 4 – Experiment
 Do the experiment! 
@@ -307,7 +307,7 @@ If this is the tool you want to progress with, take some time to note down your 
 Up until now, this toolkit has considered some fairly general experiments and processes suitable for any tool. Now it will focus in on the specifics of writing for AI-powered stories and games. Not every method will be suitable for every type of work and this is not intended to be an exhaustive list – it should instead provide some starting points to aid you in developing your own writing strategies and processes. You may want to use a single method or several within one project. Note that most of the methods here focus on character and conversation. This is because most AI-powered narratives use the AI-character and their dialogue as the main driver of the story. However, if you’d like to try something a little different, the Text Generation Toolkit and related Case Studies might have some useful examples.
 
 ## 4.1 Drafting
-It’s probably advisable for at least some of your drafting to occur outside of your chosen tool. This will allow you to make mistakes and work out your characters and story without investing a lot of time in coding. However, if you’re very experienced, spent some time designing experimental pieces or are making a short and simple game, you may wish to fast forward ahead to Prototyping in Section 4.2.
+It’s probably advisable for at least some of your drafting to occur outside of your chosen tool. This will allow you to make mistakes and work out your characters and story without investing a lot of time in coding. However, if you’re very experienced, spent some time designing experimental pieces or are making a short and simple game, you may wish to fast forward ahead to Prototyping in [Section 4.2](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI#42-prototyping).
 
 ### 4.1.1 Method 1: Persona Creation
 As the name suggests, Persona Creation involves developing a [Persona](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#persona) for the character(s) the user will interact with. This includes detailed consideration of their personality, including likes and dislikes and sample snippets of dialogue which capture the character’s tone, attitude and any verbal tics or habits. This design method is particularly useful for games and stories where the main focus is the relationship between the player and the AI character. 
@@ -318,7 +318,7 @@ As the name suggests, Persona Creation involves developing a [Persona](https://g
 Conversation Flow is a catchall term for how a typical conversation with an AI character might play out. Again, [Google have a variety of resources](https://designguidelines.withgoogle.com/conversation/conversation-design-process/write-sample-dialogs.html) for designing conversation flows, many of which involve creating simple flow diagrams. These diagrams are useful for getting a sense of how your story might run from beginning to end. The main drawback here is that these flows often only include best- or worst-case scenarios (e.g. the player fully co-operating, or attempting to totally de-rail the narrative) and therefore you may find some blind spots or gaps when moving to the implementation phase, particularly if you are using a lot of branching choices. However, this needn’t be a problem as long as you are aware when implementing. Examples are also usually geared towards commerce rather than narrative, so additional examples from non-AI videogames may be of use here. (See [both sets of Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki#case-studies) for more).
 
 ### 4.1.3. Method 3: Draft Database
-Many narrative designers in the games industry spend far more time writing in Excel spreadsheets than expected. Depending on the nature of your story, an Excel spreadsheet can be very useful for drafting your AI-powered narrative as you can use it to start building a database of the **[knowledge model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#knowledge-model)** your AI character(s) will need to have. An example Excel database is given in the AI-powered Case Studies PDF and in the Github repository. This method may be more useful in stories where the main focus of the narrative is uncovering a mystery or finding out more about the story’s world, inhabitants and events.
+Many narrative designers in the games industry spend far more time writing in Excel spreadsheets than expected. Depending on the nature of your story, an Excel spreadsheet can be very useful for drafting your AI-powered narrative as you can use it to start building a database of the **[knowledge model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#knowledge-model)** your AI character(s) will need to have. An example Excel database is given in the [AI-powered Case Studies PDF](https://github.com/IngameDundee/CreativityAmplification/blob/main/Case_Studies/AI-Powered%20Case%20Studies.pdf) and in the Github repository. This method may be more useful in stories where the main focus of the narrative is uncovering a mystery or finding out more about the story’s world, inhabitants and events.
 
 ## 4.2 Prototyping
 Prototyping may be considered another form of drafting. The key difference between the drafts in the previous section and the prototypes described below is that the latter result in a playable piece. You may wish to expand one of your earlier experimental pieces to create your prototype. 
@@ -337,7 +337,7 @@ The main thing to remember is that at this stage, you are simply trying to get t
 Once you have a fully playable prototype from beginning to end, the process is really no different to any other game develop cycle – continue to play and improve your piece. Accidentally saving over your current draft could cause problems or loss of work (and with autosave functions in some of the tools, it’s easily done). Therefore if you aren’t already used to working with a versioning tool such as [Perforce](https://www.perforce.com/products/helix-core/free-version-control) or Github, you should consider making use of one. Github is a good starting place for complete beginners. 
 
 ## 4.4 Key Takeaways
-In the AI-Powered Case Studies, you’ll find examples of all of these various processes. However, for convenience, here are a few of the main points to remember:
+In the [AI-Powered Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies), you’ll find examples of all of these various processes. However, for convenience, here are a few of the main points to remember:
 
 •	Be aware of the technological limitations of the tools and systems you are using and build those limitations into your narrative design
 
@@ -348,6 +348,6 @@ In the AI-Powered Case Studies, you’ll find examples of all of these various p
 # 5 Conclusions
 This toolkit began with considering what AI technologies are, what they can do and whether they are relevant to your project. In order to help you decide, it provided some examples of AI-driven games, and a framework for analysing them in order to help drive your own project forwards. It provided some suggestions for AI-powered tools, systems you could use, and some experiments for getting to grips with those tools (and any others you may find). Finally, it suggested some processes and techniques for the actual business of writing your AI-powered narrative. 
 
-Other areas of the wiki (particularly the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)) contain further reading which may be useful. If you’re particularly interested in writing, the toolkits Writing with AI and [Writing with Text Generators](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators) may also be of interest.
+Other areas of the wiki (particularly the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)) contain further reading which may be useful. If you’re particularly interested in writing, the toolkits [Writing with AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-AI) and [Writing with Text Generators](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators) may also be of interest.
 
 Good luck with your AI-powered project!
