@@ -192,7 +192,7 @@ Often when we analyse a text, we think about the intent of the author, or the ef
 # 4 What Next?
 You should now have an overview of some of the things you can do with AI, whether that’s using a chatbot as a sounding board for your ideas, or getting an AI analysis of your work. 
 
-The accompanying documents (particularly the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)) contain further reading which may be useful. If you’re particularly interested in making AI-powered narratives, the other toolkit in this series, [Writing for AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI) may also be of interest. For other methods to inspire and prompt your writing, take a look at the [Writing with Text Generators Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators).
+The [accompanying documents](https://github.com/IngameDundee/CreativityAmplification/tree/main/Toolkits/Additional_Documentation) (particularly the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)) contain further reading which may be useful. If you’re particularly interested in making AI-powered narratives, the other toolkit in this series, [Writing for AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI) may also be of interest. For other methods to inspire and prompt your writing, take a look at the [Writing with Text Generators Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators).
 
 ***
 
