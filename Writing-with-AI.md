@@ -5,19 +5,19 @@ This toolkit is intended for writers who have never worked with AI but are curio
 
 The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of some of the potential applications of AI in relation to creative writing. 
 
-Writers who are already familiar with the principles of AI, or who wish to undertake more complex projects, may be interested in the Toolkit Writing for AI. 
+Writers who are already familiar with the principles of AI, or who wish to undertake more complex projects, may be interested in the [Toolkit Writing for AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI). 
 
 ## 1.1 Using InGAME Toolkits
 The remainder of this guide includes 3 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These documents can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. Words in bold blue are defined in the Glossary. If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
 ### 1.1.1 In this Wiki
-*Section 2* 
+[Section 2](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-AI#2-what-is-ai-and-why-write-with-it)
 Describes what the guide means by AI, offers some examples of AI-assisted writing to read and play, and suggests some tools to create similar effects.
 
-*Section 3*
+[Section 3](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-AI#3-experiments-and-exercises)
 Suggests some experiments to undertake with AI to increase your understanding.
 
-*Section 4*
+[Section 4](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-AI#4-what-next)
 Suggests how you might build on your experiments and offers some areas for further study.
 
 ### 1.1.2 Additional Documents
@@ -37,7 +37,7 @@ Provides a full glossary of terms used across all toolkits.
 Gives a brief overview of the research behind this and other toolkits and the background of the lead researcher who undertook it.
  
 # 2 What is AI and Why Write With it?
-The term ‘[AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#ai)’ generally refers to programs which allow machines to act autonomously in some way. However, the range and detail of what is considered ‘intelligence’ varies greatly in different disciplines, studies and time periods. You can read more about this in [Julian Togelius’ blog](http://togelius.blogspot.com/2020/08/a-very-short-history-of-some-times-we.html). (For the full reference and other reading materials you may find useful, please see the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)).
+The term **‘[AI](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#ai)’** generally refers to programs which allow machines to act autonomously in some way. However, the range and detail of what is considered ‘intelligence’ varies greatly in different disciplines, studies and time periods. You can read more about this in [Julian Togelius’ blog](http://togelius.blogspot.com/2020/08/a-very-short-history-of-some-times-we.html). (For the full reference and other reading materials you may find useful, please see the [Bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources)).
 
 AI is extremely good at handling large amounts of data, finding patterns, executing rule-based tasks and remixing input in unusual ways. It’s not so good at generating content spontaneously, creating coherent stories or distinguishing nuance and context. This means there’s a huge amount of scope to put it to work in interesting and creative ways, resulting in works that would not be possible using solely AI computation or solely human creativity.  
 
@@ -60,7 +60,7 @@ This section provides a few examples which use AI technologies to tell stories i
 
 *Premise:* 3 characters living in a future where people sell their blood have an argument over their relationship.
 
-*Approach:* This short was written by an AI which had been trained on science fiction film and television scripts. The output was then edited and filmed by the production team. Comparing the [original script](https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf) with the final video gives an indication of some of the curatorial decisions made by the actors, writer and directors. 
+*Approach:* This short was written by an AI which had been trained on science fiction film and television scripts. The output was then edited and filmed by the production team. Comparing the [original script](https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf) with the final video gives an indication of some of the creative decisions made by the actors, writer and directors. 
 
 ### 2.1.2 Our Precious Future 
 *[Our Precious Future](https://www.wattpad.com/645750394-our-precious-future-short-story-%E2%9C%93-broken-time)* 
