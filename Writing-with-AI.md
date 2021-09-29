@@ -1,7 +1,7 @@
 A practical guide for writers.
 
 # 1 Introduction
-This toolkit is intended for writers who have never worked with AI but are curious as to how it might be applied to their work or benefit their writing. The guide assumes no previous knowledge of AI or coding. 
+This toolkit is intended for writers who have never worked with AI but are curious as to how it might be applied to their work or benefit their writing. The guide assumes no previous knowledge of AI or coding. See the repository for a [PDF version](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Writing%20with%20AI.pdf).
 
 The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of some of the potential applications of AI in relation to creative writing. 
 
