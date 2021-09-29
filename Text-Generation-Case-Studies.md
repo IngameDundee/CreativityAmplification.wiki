@@ -2,7 +2,7 @@
 
 ## Example: The Zoo of Unnamed Creatures
 ### Overview
-A short demo illustrating potential usage of Trice. (For a brief overview of the demo’s content, see the [Writing with Text Generators Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#214-zoo-of-unnamed-creatures). For more information on Grammars in general and Tracery, in particular, see [this section](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#23-potential-tools-and-methods) of the toolkit).
+A short demo illustrating potential usage of [Trice](https://github.com/incobalt/Trice/blob/master/README.md). (For a brief overview of the demo’s content, see the [Writing with Text Generators Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#214-zoo-of-unnamed-creatures). For more information on Grammars in general and Tracery in particular, see [this section](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#23-potential-tools-and-methods) of the toolkit).
 
 ### Strengths
 •	Easy to generate large volumes of text with just a few **[grammars](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#grammar-text-generation)**
@@ -56,7 +56,7 @@ The player joins a tea party with three debutants who discuss a variety of poten
 •	Characters lack distinctive ‘voice’ (presumably because they are sharing some grammars)
 
 ### Design Constraints
-The complexity of Subject and Subjectivity could not be recreated in a simple tool like Bitsy. However, the key elements drawn on were the creation of a world where narrative exploration is the key mode of interaction, there’s no win state (the experience ends when the player has had enough), experimentation with degrees of randomisation and use of Bitsy’s dialogue shuffle feature.
+The complexity of Subject and Subjectivity could not be recreated in Bitsy without additional code. However, the key elements drawn on were the creation of a world where narrative exploration is the key mode of interaction, there’s no win state (the experience ends when the player has had enough), experimentation with degrees of randomisation and use of Bitsy’s dialogue shuffle feature.
 
 ### Experiment
 [Bake Off Eternal](https://notagoth.itch.io/bake-off-eternal), a short Bitsy narrative with generated elements was created. 
