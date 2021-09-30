@@ -2,6 +2,8 @@
 
 The 3% Challenge (2019) Doppio Games Ltd [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
 
+AI and Games (2020) ‘How Watch Dogs: Legion’s “Play as Anyone” Simulation Works’. AI and Games. [YouTube] <https://www.youtube.com/watch?v=SXn_c-HM0Vk>
+
 Avery (2018) by MixedBag [Game: Mobile] Torino, Italy: IBM 
 <http://mixedbag.it/portfolio/avry/>
 
