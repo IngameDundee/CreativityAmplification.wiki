@@ -49,6 +49,8 @@ Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters
 
 Galatea (2000) by Emily Short [Game: PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
 
+Harper, Todd (2011) ‘Rules, Rhetoric and Genre: Procedural Rhetoric in Persona 3’. Games and Culture. 6 (5) 395-413. < https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675>
+
 Heasley, Colin & Emma Brewer (2019) ‘Public Disgrace Generator’. McSweeney’s Internet Tendency. July 9th 2019. Available from: <https://www.mcsweeneys.net/articles/public-disgrace-generator>
 
 Klimas, Chris et al (2009) Twine [Code: Html] <https://twinery.org/> 
