@@ -171,7 +171,7 @@ Poem generated with A Weird Randomised Love (?) Poem, Clark (2021)
 ### Overview:   
 The player commands a team of hackers who undertake covert operations.
 
-Every character in the game is procedurally generated, and many can be recruited. They have friends and likes and dislikes which are updated dynamically according to player actions (for example, if a character is largely virtuous and they witness the player character committing a crime, their opinion of the player character will decline).
+[Every character in the game is procedurally generated](https://www.youtube.com/watch?v=SXn_c-HM0Vk), and many can be recruited. They have friends and likes and dislikes which are updated dynamically according to player actions (for example, if a character is largely virtuous and they witness the player character committing a crime, their opinion of the player character will decline).
 
 ### Strengths
 •	While many character traits (of both personality and appearance) are randomised, this is within a strict rule set to prevent any completely outlandish match ups (for example, a punk who works at the Bank of England)
