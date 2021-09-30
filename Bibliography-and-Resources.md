@@ -102,6 +102,8 @@ Togelius, Julian (2020) ‘A very short history of some times we solved AI’. I
 
 Various. ‘Sherlock Mysteries: SHCD Inspired Game for Google Assistant’. In Board Game Geek, Nov. 2018. <https://boardgamegeek.com/thread/2086025/sherlock-mysteries-shcd-inspired-game-google-assis>
 
+Vincent, James (2020) ‘OpenAI’s Latest Breakthrough is Astonishingly Powerful, but Still Fighting its Flaws’. In The Verge. July 30th 2020. <https://www.theverge.com/21346343/gpt-3-explainer-openai-examples-errors-agi-potential>
+
 Vinge, Vernor (1993) ‘The Coming Technological Singularity: How to Survive in the Post-Human Era’ in Vision-21, NASA, Westlake, Ohio, pp. 11–23.
 <https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19940022855.pdf>
 
