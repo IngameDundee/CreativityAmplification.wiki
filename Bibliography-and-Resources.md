@@ -170,6 +170,10 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 [Language is a Virus](http://www.languageisavirus.com/index.php) (a collection of text generation tools and toys for writers)
 
 ## Writing with AI
+[GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
+
 [How to write with Artificial Intelligence](https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3)
 
 [Expressive Intelligence Studio](https://eis.ucsc.edu/) (UCSC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the [tools](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#tools) section above) 
+
+[Women Reclaiming AI](https://womenreclaimingai.com/)
