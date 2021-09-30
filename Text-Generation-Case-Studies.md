@@ -101,7 +101,7 @@ The storylet system was unfortunately somewhat unintuitive to use, and limited b
 ### Overview
 A teenager must keep up the pretence of school and social life while acting as a vigilante superhero.
 
-The narrative is **[modular](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#modular-stories)** (another form of storylet-based storytelling), with the reader-player able to pursue friendships with characters, each with their own individual storylines, alongside the main plot. 
+The narrative is **[modular](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#modular-stories)** (another form of storylet-based storytelling), with the reader-player able to pursue friendships with characters, each with their own individual storylines, alongside the main plot. For more on the narrative design of the Persona games, see [this article](https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675) by Todd Harper.
 
 ### Strengths
 •	Creates a sense of a living world as characters move between locations and send text messages
