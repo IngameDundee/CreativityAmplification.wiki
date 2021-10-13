@@ -116,6 +116,8 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 ## Tools
 [Actions on Google](https://developers.google.com/assistant/conversational/quickstart)
 
+[Artbreeder](https://www.artbreeder.com/)
+
 [Bitsy](https://ledoux.itch.io/bitsy)
 
 [Charisma AI](https://charisma.ai/)
