@@ -1,3 +1,6 @@
+(For an outline of the full design process used in all Case Study experiments, see the [Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide)). PDF version available [here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Quickstart%20Guide.pdf).
+There is a PDF version of this document [here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Case_Studies/Text%20Gen%20Case%20Studies.pdf).
+
 # Case Study 1: Trice (Twine Sugarcube)
 
 ## Example: The Zoo of Unnamed Creatures
@@ -29,7 +32,7 @@ A [Creative Prompt Generator](https://notagoth.itch.io/creative-prompt-generator
 ### Evaluation
 As observed in the demo piece, Trice allows rapid generation of large volumes of text. Grammars are easy to expand, with little to no risk of breaking systems elsewhere, even when one grammar is re-used in multiple places. The key issue with the Creative Prompt Generator was that attempting to bring the disparate generated results together in one grammar resulted in tense inconsistencies and incoherent textual mash-ups. However, this could be addressed either by adjusting the JSON code used in Tricery to create new rules, using Twine variables (e.g. setting a variable to maintain coherence) or simply by taking more care in the structuring of the fragments (e.g. ensuring the same tense is already used throughout).
 
-The Eurovision Song Contest Generator was an attempt to add a framing narrative around the generated text. This was done via a narrator voice which maintained consistent tone even where the text itself varied. 
+The Eurovision Song Contest Generator was an attempt to add a framing narrative around the generated text. This was done via a narrator voice which maintained consistent tone even where the text itself varied. Download the index.html file [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/Creative_Prompt_Generator/Twine_Sugarcube) clone the repository and open it in Twine to examine this concept further. Please note you will also need the Tracery files contained in the same folder in order to run the generator locally - this should work automatically from the cloned repository but you will need to copy the whole folder if moving them around elsewhere. 
 
 # Case Study 2: Bitsy
 
@@ -59,7 +62,7 @@ The player joins a tea party with three debutants who discuss a variety of poten
 The complexity of Subject and Subjectivity could not be recreated in Bitsy without additional code. However, the key elements drawn on were the creation of a world where narrative exploration is the key mode of interaction, there’s no win state (the experience ends when the player has had enough), experimentation with degrees of randomisation and use of Bitsy’s dialogue shuffle feature.
 
 ### Experiment
-[Bake Off Eternal](https://notagoth.itch.io/bake-off-eternal), a short Bitsy narrative with generated elements was created. 
+[Bake Off Eternal](https://notagoth.itch.io/bake-off-eternal), a short Bitsy narrative with generated elements was created. You can view the html file [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/BakeOff_Eternal/Bitsy) clone the repository and open it in Bitsy to examine the generator further.
 
 ### Evaluation
 Bitsy’s simple colour palettes mean that games created with the tool typically display a kind of **[visual rhetoric](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#visual-rhetoric)**, with players naturally encouraged to attempt to interact with items which stand out from the rest of the environment, and/or have animations applied to them. 
@@ -90,10 +93,10 @@ Time moves on around the player-character, Irene, and this causes changes to the
 The system must result in a living eco system of some kind, with a light narrative and some persistent story elements. The main features of [Twine’s Storylet system](https://videlais.com/2021/01/22/working-with-storylets-in-harlowe-3-2-and-later/): opening and closing storylets, setting urgency and exclusivity.
 
 ### Experiment
-There was some initial brainstorming on a Google jam board, although very little of this made it through to the final work [(Woodland Wanderings)](https://notagoth.itch.io/woodland-wanderings) beyond the overall concept – a text-based narrative taking the reader-player on a walk through a woodland that changes with the seasons.
+There was some initial brainstorming on a Google jam board, although very little of this made it through to the final work [(Woodland Wanderings)](https://notagoth.itch.io/woodland-wanderings) beyond the overall concept – a text-based narrative taking the reader-player on a walk through a woodland that changes with the seasons. 
 
 ### Evaluation
-The storylet system was unfortunately somewhat unintuitive to use, and limited by the fact that Twine converts passage names into links to show storylet content to the user, which telegraphs to the reader-player when they are returning to the same passages, even if other methods are being used to vary content within the passages themselves (such as the ‘either’ command). Because the passage names are called from an array, the way they display is also somewhat limited. A workaround is possible to rename passages on the fly, but this is a little convoluted (see the section named ‘Storylets_Seasons’ either in the Twine html file, or in the code in the PDF.) It was also necessary to find workarounds to vary the links shown when more than one link is available (default behaviour seems to be to always show the same two links – you can see the workarounds in the passages named Spring, Summer, Autumn and Winter). However, it is worth noting that this was the first piece created with a storylet system, and therefore some of the issues may have been simply due to a lack of familiarity.
+The storylet system was unfortunately somewhat unintuitive to use, and limited by the fact that Twine converts passage names into links to show storylet content to the user, which telegraphs to the reader-player when they are returning to the same passages, even if other methods are being used to vary content within the passages themselves (such as the ‘either’ command). Because the passage names are called from an array, the way they display is also somewhat limited. A workaround is possible to rename passages on the fly, but this is a little convoluted (see the section named ‘Storylets_Seasons’ either in the Twine html file, or in the code in the PDF.) It was also necessary to find workarounds to vary the links shown when more than one link is available (default behaviour seems to be to always show the same two links – you can see the workarounds in the passages named Spring, Summer, Autumn and Winter). However, it is worth noting that this was the first piece created with a storylet system, and therefore some of the issues may have been simply due to a lack of familiarity. You can view the html file [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/Woodland_Wanderings/Twine_Harlowe/Woodland_Wanderings). Clone the repository and open it in Twine to analyse it further.
 
 # Case Study 4 – Twine (Generation & Narrative)
 
