@@ -240,7 +240,9 @@ The planning and writing stages should help iron out some of the potential issue
 To summarise the points above, the most important elements to remember when writing with text generators:
 
 •	Have a clear purpose in mind. Whether this is in terms of using generators or creating them, you’ll get the best out of using them if you know your core reason for doing so.
+
 •	Leave yourself clear instructions and notes. While a generator’s purpose may seem clear at first, as the project expands and grows in complexity, it’s easy to lose sight of how the various generative elements work and/or affect one another. 
+
 •	Accept that you will sometimes generate strange incoherent ramblings – the unpredictability of generated text is what makes it fun. 
 
 
