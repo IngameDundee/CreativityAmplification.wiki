@@ -1,4 +1,4 @@
-A **[TLDR](https://github.com/IngameDundee/CreativityAmplification/wiki/glossary/#tldr)** version of the experimentation process used throughout the [toolkits](https://github.com/IngameDundee/CreativityAmplification/wiki#toolkits-overview).
+A **[TLDR](https://github.com/IngameDundee/CreativityAmplification/wiki/glossary/#tldr)** version of the experimentation process used throughout the [toolkits](https://github.com/IngameDundee/CreativityAmplification/wiki#toolkits-overview). [Downloadable PDF available here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Quickstart%20Guide.pdf).
 
 # Step 1: 
 Choose the **[Creativity Amplifier](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#creativity-amplifier)** (CA) you are most interested in (for example: AI, text generation etc)
