@@ -1,6 +1,6 @@
 Welcome to the Creativity Amplification wiki.
 
-This wiki aims to explain and organise the contents of the [Creativity Amplification toolkits](https://github.com/IngameDundee/CreativityAmplification) as well as providing an online version of their content. All information in the wiki is also available [via the Github folder structure as PDFs](https://github.com/IngameDundee/CreativityAmplification/tree/main/Toolkits).
+This wiki aims to explain and organise the contents of the [Creativity Amplification toolkits](https://github.com/IngameDundee/CreativityAmplification) as well as providing an online version of their content. All information in the wiki is also available [via the Github folder structure as PDFs](https://github.com/IngameDundee/CreativityAmplification/tree/main/Toolkits). If you wish to use the project files within this Github in your own projects, you will need to [clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to your machine. Please note the Creative Commons license of each individual tool before creating and/or publishing your own versions. Links to the tools and their T&Cs are available throughout the toolkits. 
 
 # Toolkits Overview
 
