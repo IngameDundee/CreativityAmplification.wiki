@@ -1,4 +1,4 @@
-(For an outline of the full design process used in all Case Study experiments, see the Quickstart Guide).
+(For an outline of the full design process used in all Case Study experiments, see the [Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide)). PDF version available [here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Quickstart%20Guide.pdf).
 (Please note – since completion of this toolkit, Spirit AI's Character Engine has been retired. However, the techniques used could be applied to another AI system, such as [Charisma](https://charisma.ai/), and its underlying engine, [Expressionist](https://github.com/james-owen-ryan/expressionist), remains available).
 # Case Study 1 - Google Assistant
 ## Example: Sherlock Holmes Mysteries
@@ -24,7 +24,7 @@ The player may access a map, an inventory of clues and a newspaper. The map and 
 At time of experimentation, Google Assistant was not geared towards use as a writing tool (although there have been subsequent updates). The primary focus of Google Actions is as a tool for commercial use, e.g. to aid with selling goods or services in the absence of a human sales assistant. Therefore this was the key constraint around character design. As this was the first experiment undertaken, employing [Google’s Persona design walkthrough](https://designguidelines.withgoogle.com/conversation/conversation-design-process/create-a-persona.html) was used as the other main design constraint. 
 
 ### Experiment
-A short Google Assistant prototype was created. Unfortunately Google do not make it possible to share work-in-progress projects made with Google Assistant. 
+A short Google Assistant prototype was created. Unfortunately Google do not make it possible to share work-in-progress projects made with Google Assistant, although the planning documents can be found [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/AI/Time_Tourist/Google_Assistant). 
 
 ### Evaluation
 The design method used to create Google Actions was a useful entry point for thinking about the Persona of the AI agent but was geared towards encouraging limited single-word responses from users, which made storytelling challenging.
@@ -51,12 +51,12 @@ The AI handles all characters in [Restless](https://inthewalls.itch.io/restless)
 •	UI took some trial and error to understand. Labels such as ‘Your Emotions’ and ‘Topics’ may have helped.
 
 ### Design Constraints
-The persona sheet from [Case Study 1](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies/#Case-Study-1---Google-Assistant) was used to further develop both the agent character and player character. The test piece was designed with the narrative constraints: invert the customer/assistant roles usually found in AI agents; encourage the reader-player to roleplay their character, and the game play constraint: use mood functionality.
+The [persona sheet](https://github.com/IngameDundee/CreativityAmplification/blob/main/Projects/AI/Time_Tourist/Google_Assistant/Time%20Tourist%20Persona%20Design.pdf) from [Case Study 1](https://github.com/IngameDundee/CreativityAmplification/wiki/AI-Powered-Case-Studies/#Case-Study-1---Google-Assistant) was used to further develop both the agent character and player character. The test piece was designed with the narrative constraints: invert the customer/assistant roles usually found in AI agents; encourage the reader-player to roleplay their character, and the game play constraint: use mood functionality.
 
 ### Experiment
 A short menu-based [Spirit](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/) prototype was created in which the player roleplays as a travel agent helping a difficult tourist (the AI Agent). The player is permitted to reflect their mood in their responses. However, the Time Tourist character in turn responds differently according to player behaviour, so too many rude or uncooperative responses results in the Tourist ending the conversation (further subverting the generally expected subservience of the AI agent).
 
-Because the Spirit Character Engine Authoring Tool (CE) overwrites the Sheaf file with each save (unless a new Sheaf is created each time) an excel spreadsheet was used to capture all the Fragments created. This allowed for structural planning, and freedom to edit Fragments within the CE tool knowing that they were retained in the spreadsheet.
+Because the Spirit Character Engine Authoring Tool (CE) overwrites the Sheaf file with each save (unless a new Sheaf is created each time) an [excel spreadsheet](https://github.com/IngameDundee/CreativityAmplification/blob/main/Projects/AI/Time_Tourist/Spirit_AI/Script_Draft_2xlsx%20.xlsx) was used to capture all the Fragments created. This allowed for structural planning, and freedom to edit Fragments within the CE tool knowing that they were retained in the spreadsheet.
 
 ### Evaluation
 The menu-based system allowed for quick the creation of a complex branching narrative with multiple endings. However, due to CE’s use of time as a baked-in principle, or ‘Classifier’ (e.g. Pre-defined ways of reacting to questions the user could ask which incorporate the word ‘When’), the time travel theme caused issues. The easiest way to solve this was to turn the ‘When’ classifier off, although naturally, a more robust solution (or different central topic) would be needed for a full project. 
@@ -126,7 +126,7 @@ An AI trained on science fiction scripts was given a prompt to write its own. Th
 (Constraints are described in more detail in the design document) The process must result in a multi-character free input game. The creator must collaborate with an AI in some way. The characters and the central ideas of the plot must be chosen by the AI. However, due to the lack of coherence in Sunspring it was decided the text would be human-authored.
 
 ### Experiment
-The initial phase involved brainstorming with the AI chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/) to develop a game concept. This was then recorded in a design document.
+The initial phase involved brainstorming with the AI chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/) to develop a game concept. This was then recorded in a [design document](https://github.com/IngameDundee/CreativityAmplification/blob/main/Projects/AI/Elevenses_with_Eddie_Murphy/Spirit_AI/MultiCharacter_Script_Draft.xlsx).
 
 ### Evaluation
 Brainstorming proved extremely difficult in some instances, since the bot was clearly designed to give non-committal responses. Paul Piwek provides some suggestions for approaching conversations with dialogue systems as ‘dialogue games’ in order to understand how they work and test their limits. While not always successful, developing and employing these strategies proved useful in a variety of ways. 
@@ -212,4 +212,4 @@ It was originally intended that this would be a VR experience, but this element 
 
 The STT functionality was very sensitive to background noise, and therefore a ‘speak’ button had to be employed to limit the time the system is ‘listening’. Similarly, the STT struggled to interpret certain accents and voices – permitting users to type their responses is recommended for future iterations to aid accessibility. For a full analysis of the creation process, see Lynda Clark, Jung In Jung, Stuart Anderson, Paul Blackham, & Divij Sood (2020) [‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game.](https://dl.acm.org/doi/10.1145/3383668.3419913) CHI PLAY EA '20. New York: Association for Computing Machinery (ACM). Preprint version available in the Github Repository. 
 
-For all supporting documentation and files relating to all case studies listed here, see the Github Repository.
+For all supporting documentation and files relating to all case studies listed here, see the [Github Repository](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/AI).
