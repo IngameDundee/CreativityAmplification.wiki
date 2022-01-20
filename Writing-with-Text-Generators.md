@@ -143,6 +143,8 @@ As Anastasia Salter and Stuart Moulthrop point out in their [introduction to tex
 
 *Quick Start Guide:* To get started with Tracery, use creator Kate Compton’s [Tutorial](http://www.crystalcodepalace.com/traceryTut.html).
 
+For those looking for something more complex, there are various online corpora available, such as the one used in [Mainframe](http://mainframe.intelligent-artifice.com/). (See Case Study 4 for more information).
+
 ### 2.3.3 Storylets
 **[Storylets](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#storylets)** are a way of telling a non-linear story without (or in addition to) **[branching](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#branching-narrative-branches)**. They offer a modular method of storytelling where each storylet is gated according to reader-player actions and variables and the world state of the narrative. Twine recently added a specific Storylet function, although this method can be recreated in most narrative engines and tools, and in a lot of different ‘shapes’ [as explained by Emily Short.](https://emshort.blog/2019/11/29/storylets-you-want-them/)
 
