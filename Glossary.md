@@ -19,6 +19,9 @@ Adding text comments to code which will not affect the program when it is run an
 # Constraints
 A method of designing which helps give focus and direction to the project. Pamela Stokes (2006, p. 8) suggests goal, subject and task (method) constraints, while [Emily Short](https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/) describes them in terms of goals, and advocates setting goals for narrative, genre, pacing, technology (tools) and, if necessary, commerce.  
 
+# Corpora
+A code resource consisting of a large number of structured texts. May be used to create and/or complexify a [grammar](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/#grammar-text-generation).
+
 # Creativity Amplifier
 A technology or process which extends a writer or artist’s creative capabilities (e.g. PhotoShop; Index Cards; AI)
 
