@@ -98,7 +98,38 @@ There was some initial brainstorming on a Google jam board, although very little
 ### Evaluation
 The storylet system was unfortunately somewhat unintuitive to use, and limited by the fact that Twine converts passage names into links to show storylet content to the user, which telegraphs to the reader-player when they are returning to the same passages, even if other methods are being used to vary content within the passages themselves (such as the ‘either’ command). Because the passage names are called from an array, the way they display is also somewhat limited. A workaround is possible to rename passages on the fly, but this is a little convoluted (see the section named ‘Storylets_Seasons’ either in the Twine html file, or in the code in the PDF.) It was also necessary to find workarounds to vary the links shown when more than one link is available (default behaviour seems to be to always show the same two links – you can see the workarounds in the passages named Spring, Summer, Autumn and Winter). However, it is worth noting that this was the first piece created with a storylet system, and therefore some of the issues may have been simply due to a lack of familiarity. You can view the html file [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/Woodland_Wanderings/Twine_Harlowe/Woodland_Wanderings). [Clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and open the file in Twine to analyse it further.
 
-# Case Study 4 – Twine (Generation & Narrative)
+#Case Study 4: Twine Harlowe (Generation & Narrative 1)
+
+## Example: Mainframe
+### Overview
+In [Mainframe](http://mainframe.intelligent-artifice.com/), you are the only surviving crew member on a spaceship that has suffered a catastrophic failure of some kind. You must search the ship and attempt to reboot the mainframe.
+
+This work makes use of specialist [corpora](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#corpora) to randomise the text. The narrative is very light, and much of it is implied rather than explicitly explained to allow for the generated text. 
+
+### Strengths
+•	No replay is quite the same due to the vastness of the corpora used 
+
+•	Grammars and corpora used all match the tone of the piece, meaning it’s highly atmospheric
+
+•	Lack of specificity around core story serves dual purpose of avoiding contradicting generated text and developing a sense of mystery
+
+### Challenges
+•	Goals, progress and end point are unclear due to randomisation and mysterious tone. Some actions change the environment and player character, but the impact of this is not communicated to the player
+
+•	Structures become repetitive very quickly. While the text itself is incredibly variable, the basic loop of gameplay is very short (explore, find, return to mainframe). This would not be a problem were it not for the challenge above.
+
+### Design Constraints
+Building on the learnings from the previous Tracery and storylets experiments, recreate the function of Tracery in Twine Harlowe, rather than the more code-heavy Twine Sugarcube. 
+
+Keep narrative light, with the focus being on using grammars in a complex manner to keep the narrative varied, but also make the impact of the reader-player’s choices clear. 
+
+### Experiment
+A [short fantasy story generator](https://notagoth.itch.io/short-fantasy-story-generator?secret=fCPRYEAlYoJGGIl4xVpld8BYwvg) was created. (Files available (here)[https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/Fantasy_Short]). While the story and central characters change each time, the overall structure is very simple and remains the same – the reader-player may choose between joining the family business and striking out alone, a disaster of some kind befalls the player character and then, dependent on previous choices, they may return home, continue their new life, or travel elsewhere. Depending on player choices, they may also meet a spouse. The final section acts as a summary which reports the player’s actions back to them. 
+
+### Evaluation
+It is possible to recreate much of Tricery/Sugarcube’s functionality in Harlowe simply by using datamaps and the ‘display’ function. However, the finally summary section needed a lot of conditional text to ensure it worked in all eventualities. 
+
+# Case Study 5 – Twine (Generation & Narrative)
 
 ## Example: Persona 5
 ### Overview
@@ -127,7 +158,7 @@ The [story](https://notagoth.itch.io/uncle) and generated functions were fully p
 ### Evaluation
 Using different types of generation for different purposes to simulate grief, both from the perspective of someone grieving and someone attempting to support the bereaved. For example, the Uncle’s behaviours (the passage called "activity" in the code) cover a range of potential expressions of grief, from mindlessly trying to pass time, to organisational tasks associated with a loved one’s death, to trying to find reminders of the deceased. Using ‘display’ rather than ‘shuffle’ or a variable means they can be reused, and that the system does not record which actions have already been displayed. This means the Uncle may repeat behaviours, behave logically one day and strangely the next, and vice versa. The TV programmes and radio shows the player may choose to encounter are similarly randomised to create a sense of a world continuing around them, which may at times seem nonsensical. When combined with choices (and the withholding of choices) these methods help the reader to experience the bizarre and unsettling nature of supporting someone who is grieving. For a deeper analysis of these ideas, see the academic paper All the Small Things. 
 
-# Case Study 5 – Ink (Generation Only)
+# Case Study 6 – Ink (Generation Only)
 
 ## Example: Poem Generator
 ### Overview
@@ -168,7 +199,7 @@ Poem generated with A Weird Randomised Love (?) Poem, Clark (2021)
 
 ***
 
-# Case Study 6 – Ink (Generation with Narrative)
+# Case Study 7 – Ink (Generation with Narrative)
 
 ## Example: Watch_Dogs Legion
 ### Overview:   
