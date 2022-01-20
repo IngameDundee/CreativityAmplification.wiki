@@ -98,7 +98,7 @@ There was some initial brainstorming on a Google jam board, although very little
 ### Evaluation
 The storylet system was unfortunately somewhat unintuitive to use, and limited by the fact that Twine converts passage names into links to show storylet content to the user, which telegraphs to the reader-player when they are returning to the same passages, even if other methods are being used to vary content within the passages themselves (such as the ‘either’ command). Because the passage names are called from an array, the way they display is also somewhat limited. A workaround is possible to rename passages on the fly, but this is a little convoluted (see the section named ‘Storylets_Seasons’ either in the Twine html file, or in the code in the PDF.) It was also necessary to find workarounds to vary the links shown when more than one link is available (default behaviour seems to be to always show the same two links – you can see the workarounds in the passages named Spring, Summer, Autumn and Winter). However, it is worth noting that this was the first piece created with a storylet system, and therefore some of the issues may have been simply due to a lack of familiarity. You can view the html file [here](https://github.com/IngameDundee/CreativityAmplification/tree/main/Projects/Text_Gen/Woodland_Wanderings/Twine_Harlowe/Woodland_Wanderings). [Clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and open the file in Twine to analyse it further.
 
-#Case Study 4: Twine Harlowe (Generation & Narrative 1)
+# Case Study 4: Twine Harlowe (Generation & Narrative 1)
 
 ## Example: Mainframe
 ### Overview
@@ -129,7 +129,7 @@ A [short fantasy story generator](https://notagoth.itch.io/short-fantasy-story-g
 ### Evaluation
 It is possible to recreate much of Tricery/Sugarcube’s functionality in Harlowe simply by using datamaps and the ‘display’ function. However, the finally summary section needed a lot of conditional text to ensure it worked in all eventualities. 
 
-# Case Study 5 – Twine (Generation & Narrative)
+# Case Study 5 – Twine (Generation & Narrative 2)
 
 ## Example: Persona 5
 ### Overview
