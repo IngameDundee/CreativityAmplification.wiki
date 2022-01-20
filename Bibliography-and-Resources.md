@@ -19,6 +19,8 @@ Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambrid
 
 Brown, Tom B.; Mann, Benjamin; Ryder, Nick; Subbiah, Melanie; Kaplan, Jared; Dhariwal, Prafulla; Neelakantan, Arvind; Shyam, Pranav; Sastry, Girish; Askell, Amanda; Agarwal, Sandhini; Herbert-Voss, Ariel; Krueger, Gretchen; Henighan, Tom; Child, Rewon; Tamesh, Aditya; Ziegler, Daniel M.; Wu, Jeffrey; Winter, Clemens; Hesse, Christopher; Chen, Mark; Sigler, Eric; Litwin, Mateusz; Gray, Scott; Chess, Benjamin; Clark, Jack; Berner, Christopher; McCandlish, Sam; Radford, Alec; Sutskever, Ilya; Amodel, Dario (2020) ‘Language Models are Few-Shot Learners’. ArXiv (online): Cornell University. <https://arxiv.org/abs/2005.14165>
 
+Clark, Lynda (2022) ‘All The Small Things: Depicting the Randomisation of Grief in (Digital) Short Fiction’, Short Fiction in Theory and Practice. (Forthcoming).
+
 Clark, Lynda (2021) 'Getting Back Out There'. [Game: Ink, Web] <https://notagoth.itch.io/getting-back-out-there?secret=CRQMLoRdgnQvqFsjR9dRanKkww> (Currently unreleased)
 
 Clark, Lynda (2021) 'Uncle'. [Game: Twine Harlowe, Web] <https://notagoth.itch.io/uncle>
