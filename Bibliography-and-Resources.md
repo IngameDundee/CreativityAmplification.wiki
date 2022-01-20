@@ -41,9 +41,7 @@ Cox, Dan (2021) ‘Working with Storylets in Harlowe (3.2 and later)’. Digital
 
 Le Doux, Adam (2017) Bitsy. [Code: HTML5] <https://ledoux.itch.io/bitsy> 
 
-Graft, Kris (2018) ‘Devs weigh in on the best ways to use (but not abuse) procedural generation’. Game Developer. March 12 2018. https://www.gamedeveloper.com/design/devs-weigh-in-on-the-best-ways-to-use-but-not-abuse-procedural-generation 
-
-Howe, Daniel (2020) ‘Scripting Rita’. Observable. <https://observablehq.com/@dhowe/riscript>
+England, Liz & Horneman, Jurie (2015) Mainframe. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
 
 Friedberg, Anne (1991) ‘”Cut-ups”: A Synema of the text’. In William S. Burroughs at the Front: Critical Reception, 1959-1989. Carbondale: Southern Illinois University Press. pp. 169-174.
 
@@ -51,9 +49,15 @@ Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters
 
 Galatea (2000) by Emily Short [Game: PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
 
+Graft, Kris (2018) ‘Devs weigh in on the best ways to use (but not abuse) procedural generation’. Game Developer. March 12 2018. https://www.gamedeveloper.com/design/devs-weigh-in-on-the-best-ways-to-use-but-not-abuse-procedural-generation 
+
 Harper, Todd (2011) ‘Rules, Rhetoric and Genre: Procedural Rhetoric in Persona 3’. Games and Culture. 6 (5) 395-413. < https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675>
 
 Heasley, Colin & Emma Brewer (2019) ‘Public Disgrace Generator’. McSweeney’s Internet Tendency. July 9th 2019. Available from: <https://www.mcsweeneys.net/articles/public-disgrace-generator>
+
+Howe, Daniel (2020) ‘Scripting Rita’. Observable. <https://observablehq.com/@dhowe/riscript>
+
+Kazemi, Darius (2014) Corpora [Code: Javascript] < https://github.com/dariusk/corpora>
 
 Klimas, Chris et al (2009) Twine [Code: Html] <https://twinery.org/> 
 
