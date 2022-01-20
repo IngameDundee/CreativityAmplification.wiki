@@ -171,6 +171,8 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 [The Ultimate Character Questionnaire](https://www.novel-software.com/theultimatecharacterquestionnaire)
 
 ## Text Generation
+[Darius Kazemi’s Corpora](https://github.com/dariusk/corpora)
+
 [Development Process for Storylet-based Interactive Fiction](https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/)
 
 [Generative works made with Tracery](https://tracery.io/)
