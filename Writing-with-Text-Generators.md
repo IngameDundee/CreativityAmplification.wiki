@@ -178,7 +178,7 @@ Now consider which words in the sentence could be changed. In this example, itâ€
 
 The quick brown fox jumped over the lazy dog.
 
-You could use synonyms for the word (e.g. fast, speedy, agile) or antonyms (e.g. lively, active, energetic), or entirely different words altogether (e.g. fell, sidled, danced)
+You could use synonyms for the quick (e.g. fast, speedy, agile) or antonyms for lazy (e.g. lively, active, energetic), or entirely different words altogether in place of jumped (e.g. fell, sidled, danced)
 
 There are several potential uses for this exercise:
 1)	To spice up a sentence that you're concerned could be hackneyed or overused by finding alternative words within it.
