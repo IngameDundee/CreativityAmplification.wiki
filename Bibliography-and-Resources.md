@@ -59,7 +59,9 @@ Heasley, Colin & Emma Brewer (2019) ‘Public Disgrace Generator’. McSweeney�
 
 Howe, Daniel (2020) ‘Scripting Rita’. Observable. <https://observablehq.com/@dhowe/riscript>
 
-Kazemi, Darius (2014) Corpora [Code: Javascript] < https://github.com/dariusk/corpora>
+Jensen, Jens (2008) ‘Interactive Television – A Brief Media History’. In Proceedings of the 6th European Conference of Changing Television Environments, EuroITV 2008, Salzburg, Austria, July 3-4, pp. 1-10. <http://dx.doi.org/10.1007/978-3-540-69478-6_1> 
+
+Kazemi, Darius (2014) Corpora [Code: Javascript] <https://github.com/dariusk/corpora>
 
 Klimas, Chris et al (2009) Twine [Code: Html] <https://twinery.org/> 
 
