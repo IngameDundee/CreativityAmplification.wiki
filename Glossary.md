@@ -28,6 +28,9 @@ A technology or process which extends a writer or artist’s creative capabiliti
 # Emergent Narrative
 Narrative which arises simply through the player’s interactions or behaviours rather than due to any pre-authored plot (for example, events in **The Sims** may be considered emergent narrative).
 
+#FMV (Full Motion Video)
+Pre-recorded video content which is gamified through allowing players to make choices about the narrative, or otherwise manipulate the order of the video clips. 
+
 # Gating
 Withholding access to content until particular conditions are met, such as certain player input or updates to the [knowledge model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/#knowledge-model) or [world state](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/#world-state). 
 
@@ -59,7 +62,7 @@ Variables which contain information stored as text (e.g. player name).
 Acronym for “Too Long Didn’t Read” sometimes posted on the internet to request a shortened version of a long post, or simply to indicate displeasure at the level of detail provided.
 
 # Visual Rhetoric
-Ian Bogost coined the term ‘procedural rhetoric’ (p. 3, 2007), which refers to “the practice of persuading through processes in general and computational processes in particular.” While Bogost is specifically interested in persuasiveness of a particular viewpoint or concept expressed through game mechanics, games display other kinds of rhetoric. For example, the ways in which games encourage players to learn how to play and continue playing through interactions and rules which are not always explicitly explained, such as those presented visually (e.g. flashing objects, health bars, traversal routes indicated with lighting or colour). 
+Ian Bogost coined the term ‘procedural rhetoric’ (p. 3, 2007), which refers to “the practice of persuading through processes in general and computational processes in particular.” Visual rhetoric refers specifically to the ways in which games encourage players to learn how to play and continue playing through interactions and rules which are not always explicitly explained and are instead presented visually (e.g. flashing objects, health bars, traversal routes indicated with lighting or colour). 
 
 # World State
 Sharing many similarities with the [Knowledge Model](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/#knowledge-model), this is the state of the game world as expressed through variables, which may be persistent or changeable (e.g. persistent information such as a dead character, or changeable information such as current weather), or other recorded information such as locations visited or player-created content. 
