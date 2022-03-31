@@ -77,6 +77,10 @@ Nelson, Paul (2015) ‘Designing Branching Narrative’, The Story Element. Febr
 
 Newitz, Annalee (2016) ‘Movie written by algorithm turns out to be hilarious and intense’ [online]. Ars Technica. 9 June. Available from: http://web.archive.org/web/20200114221225/https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/
 
+Perron, Bernard, Carl Therrien, Dominic Arsenault, Martin Picard & Guilliaume Roux-Girard. (2004) ‘History and Theory of Early Interactive Cinema’, Ludi Cine. Available at: https://www.ludicine.ca/cin-ma-interactif
+
+Perron, Bernard, Dominic Arsenault, Martin Picard & Carl Therrien. (2008) ‘Methodological questions in “interactive film studies”’, New Review of Film and Television Studies, 6 (3), pp. 233–252. doi: https://doi.org/10.1080/17400300802418552
+
 Persona 5 (2016) by Atlus [Game: PS3 & PS4] Japan: Atlus & Sony 
 
 Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. pp. 179–202.
