@@ -28,7 +28,7 @@ A technology or process which extends a writer or artist’s creative capabiliti
 # Emergent Narrative
 Narrative which arises simply through the player’s interactions or behaviours rather than due to any pre-authored plot (for example, events in **The Sims** may be considered emergent narrative).
 
-#FMV (Full Motion Video)
+# FMV (Full Motion Video)
 Pre-recorded video content which is gamified through allowing players to make choices about the narrative, or otherwise manipulate the order of the video clips. 
 
 # Gating
