@@ -27,7 +27,7 @@ Clark, Lynda (2021) 'Uncle'. [Game: Twine Harlowe, Web] <https://notagoth.itch.i
 
 Clark, Lynda (2021) ‘A Weird Randomised Love (?) Poem’ [Game: Ink, Web] <https://notagoth.itch.io/weird-poetry-generator>
 
-Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).
+Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).<https://www.nawe.co.uk/DB/wip-editions/articles/x11-towards-creativity-amplification-by-lynda-clark.html> 
 
 Clark, Lynda (2021) ‘Mechanical Oracles: Writing for Talking Machines’, MIX Conference. 27th June 2021. <https://www.youtube.com/watch?v=mkstioADojU> 
 
