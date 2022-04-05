@@ -144,6 +144,8 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 
 [Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/) (now defunct, provided for reference only, please see Expressionist or Charisma as working alternatives)
 
+[Stornaway](https://www.stornaway.io/)
+
 [StoryAssembler](https://github.com/LudoNarrative/StoryAssembler)
 
 [Text Synth](https://bellard.org/textsynth/)
@@ -181,6 +183,9 @@ Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 [Modeling Conversation Flow: Types of NPC Initiative](https://emshort.blog/2009/07/22/modeling-conversation-flow-types-of-npc-initiative/) (the first in a series of blog posts by Emily Short on designing interactive conversations)
 
 [The Ultimate Character Questionnaire](https://www.novel-software.com/theultimatecharacterquestionnaire)
+
+## Interactive TV
+[Ludi Ciné](https://www.ludicine.ca/en)
 
 ## Text Generation
 [Darius Kazemi’s Corpora](https://github.com/dariusk/corpora)
