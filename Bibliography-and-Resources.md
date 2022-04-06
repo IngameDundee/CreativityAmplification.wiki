@@ -1,25 +1,25 @@
 # Bibliography
 
-The 3% Challenge (2019) Doppio Games Ltd [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
+_The 3% Challenge_ (2019) Doppio Games Ltd [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
 
-AI and Games (2020) ‘How Watch Dogs: Legion’s “Play as Anyone” Simulation Works’. AI and Games. [YouTube] <https://www.youtube.com/watch?v=SXn_c-HM0Vk>
+AI and Games (2020) ‘How Watch Dogs: Legion’s “Play as Anyone” Simulation Works’. _AI and Games_. [YouTube] <https://www.youtube.com/watch?v=SXn_c-HM0Vk>
 
-Avery (2018) by MixedBag [Game: Mobile] Torino, Italy: IBM 
+_Avery_ (2018) by MixedBag [Game: Mobile] Torino, Italy: IBM 
 <http://mixedbag.it/portfolio/avry/>
 
-Austin, Nate (2021) ‘Procgen in Wildermyth: Storytelling’. YouTube. July 15th 2021. <https://www.youtube.com/watch?v=A5BGDbLFRrE> 
+Austin, Nate (2021) ‘Procgen in Wildermyth: Storytelling’. _YouTube_. July 15th 2021. <https://www.youtube.com/watch?v=A5BGDbLFRrE> 
 
-BBC (2021) Script Library. UK: BBC Writers Room. <https://www.bbc.co.uk/writersroom/scripts>  
+BBC (2021) _Script Library_. UK: BBC Writers Room. <https://www.bbc.co.uk/writersroom/scripts>  
 
-Benjamin et al. (2016) Sunspring. Docdroid. Available from: <https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf>
+Benjamin et al. (2016) _Sunspring_. Docdroid. Available from: <https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf>
 
-Bilbrey, Katie (2018) ‘Our Precious Future’ in WattPad, Dec 2018. <https://www.wattpad.com/645750394-our-precious-future-short-story-%E2%9C%93-broken-time>  
+Bilbrey, Katie (2018) ‘Our Precious Future’ in _WattPad_, Dec 2018. <https://www.wattpad.com/645750394-our-precious-future-short-story-%E2%9C%93-broken-time>  
 
-Bogost, Ian (2007) Persuasive Games: The Expressive Power of Videogames, Cambridge, MA, USA: The MIT Press.
+Bogost, Ian (2007) _Persuasive Games: The Expressive Power of Videogames_, Cambridge, MA, USA: The MIT Press.
 
-Brown, Tom B.; Mann, Benjamin; Ryder, Nick; Subbiah, Melanie; Kaplan, Jared; Dhariwal, Prafulla; Neelakantan, Arvind; Shyam, Pranav; Sastry, Girish; Askell, Amanda; Agarwal, Sandhini; Herbert-Voss, Ariel; Krueger, Gretchen; Henighan, Tom; Child, Rewon; Tamesh, Aditya; Ziegler, Daniel M.; Wu, Jeffrey; Winter, Clemens; Hesse, Christopher; Chen, Mark; Sigler, Eric; Litwin, Mateusz; Gray, Scott; Chess, Benjamin; Clark, Jack; Berner, Christopher; McCandlish, Sam; Radford, Alec; Sutskever, Ilya; Amodel, Dario (2020) ‘Language Models are Few-Shot Learners’. ArXiv (online): Cornell University. <https://arxiv.org/abs/2005.14165>
+Brown, Tom B.; Mann, Benjamin; Ryder, Nick; Subbiah, Melanie; Kaplan, Jared; Dhariwal, Prafulla; Neelakantan, Arvind; Shyam, Pranav; Sastry, Girish; Askell, Amanda; Agarwal, Sandhini; Herbert-Voss, Ariel; Krueger, Gretchen; Henighan, Tom; Child, Rewon; Tamesh, Aditya; Ziegler, Daniel M.; Wu, Jeffrey; Winter, Clemens; Hesse, Christopher; Chen, Mark; Sigler, Eric; Litwin, Mateusz; Gray, Scott; Chess, Benjamin; Clark, Jack; Berner, Christopher; McCandlish, Sam; Radford, Alec; Sutskever, Ilya; Amodel, Dario (2020) ‘Language Models are Few-Shot Learners’. _ArXiv_ (online): Cornell University. <https://arxiv.org/abs/2005.14165>
 
-Clark, Lynda (2022) ‘All The Small Things: Depicting the Randomisation of Grief in (Digital) Short Fiction’, Short Fiction in Theory and Practice. (Forthcoming).
+Clark, Lynda (2022) ‘All The Small Things: Depicting the Randomisation of Grief in (Digital) Short Fiction’, _Short Fiction in Theory and Practice_. (Forthcoming).
 
 Clark, Lynda (2021) 'Getting Back Out There'. [Game: Ink, Web] <https://notagoth.itch.io/getting-back-out-there?secret=CRQMLoRdgnQvqFsjR9dRanKkww> (Currently unreleased)
 
@@ -27,103 +27,105 @@ Clark, Lynda (2021) 'Uncle'. [Game: Twine Harlowe, Web] <https://notagoth.itch.i
 
 Clark, Lynda (2021) ‘A Weird Randomised Love (?) Poem’ [Game: Ink, Web] <https://notagoth.itch.io/weird-poetry-generator>
 
-Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. Writing in Practice. (7).<https://www.nawe.co.uk/DB/wip-editions/articles/x11-towards-creativity-amplification-by-lynda-clark.html> 
+Clark, Lynda (2021) ‘Towards “Creativity Amplification”: or, AI for Writers, or Beating the System’. _Writing in Practice_. (7).<https://www.nawe.co.uk/DB/wip-editions/articles/x11-towards-creativity-amplification-by-lynda-clark.html> 
 
 Clark, Lynda (2021) ‘Mechanical Oracles: Writing for Talking Machines’, MIX Conference. 27th June 2021. <https://www.youtube.com/watch?v=mkstioADojU> 
 
-Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. CHI PLAY EA '20. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/10.1145/3383668.3419913>
+Clark, Lynda; Jung, Jung In; Anderson, Stuart; Blackham, Paul & Sood, Divij, (2020) ‘Euphonia: Reflecting on the Design of an AI-Powered Voice-Controlled Narrative Game. _CHI PLAY EA '20_. New York: Association for Computing Machinery (ACM), p. 204-208 <https://dl.acm.org/doi/10.1145/3383668.3419913>
 
-Clark, Lynda (2019) Elevenses with Eddie Murphy and Two Feuding Robots. [Game: Charisma AI, Web] <https://charisma.ai/play/806>
+Clark, Lynda (2019) 'Elevenses with Eddie Murphy and Two Feuding Robots'. [Game: Charisma AI, Web] <https://charisma.ai/play/806>
 
-Compton, Kate (2015) Tracery. [Code: JSON] <https://tracery.io/> 
+Compton, Kate (2015) _Tracery_. [Code: JSON] <https://tracery.io/> 
 
-Compton, Kate (ND) Tutorial: Tracery. <http://www.crystalcodepalace.com/traceryTut.html> 
+Compton, Kate (ND) _Tutorial: Tracery_. <http://www.crystalcodepalace.com/traceryTut.html> 
 
-Cox, Dan (2021) ‘Working with Storylets in Harlowe (3.2 and later)’. Digital Ephemera: Code, Commentary and Complaining. 22nd January 2021. <https://videlais.com/2021/01/22/working-with-storylets-in-harlowe-3-2-and-later/> 
+Cox, Dan (2021) ‘Working with Storylets in Harlowe (3.2 and later)’. _Digital Ephemera: Code, Commentary and Complaining_. 22nd January 2021. <https://videlais.com/2021/01/22/working-with-storylets-in-harlowe-3-2-and-later/> 
 
-Le Doux, Adam (2017) Bitsy. [Code: HTML5] <https://ledoux.itch.io/bitsy> 
+Le Doux, Adam (2017) _Bitsy_. [Code: HTML5] <https://ledoux.itch.io/bitsy> 
 
-England, Liz & Horneman, Jurie (2015) Mainframe. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
+England, Liz & Horneman, Jurie (2015) _Mainframe_. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
 
-Friedberg, Anne (1991) ‘”Cut-ups”: A Synema of the text’. In William S. Burroughs at the Front: Critical Reception, 1959-1989. Carbondale: Southern Illinois University Press. pp. 169-174.
+Friedberg, Anne (1991) ‘”Cut-ups”: A Synema of the text’. In _William S. Burroughs at the Front: Critical Reception, 1959-1989_. Carbondale: Southern Illinois University Press. pp. 169-174.
 
-Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters’. Gamasutra. January 12th 2016. <https://www.gamasutra.com/view/news/263303/3_lessons_on_procedural_storytelling_from_Moon_Hunters.php> 
+Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters’. _Gamasutra_. January 12th 2016. <https://www.gamasutra.com/view/news/263303/3_lessons_on_procedural_storytelling_from_Moon_Hunters.php> 
 
-Galatea (2000) by Emily Short [Game: PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
+_Galatea_ (2000) by Emily Short [Game: PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
 
-Graft, Kris (2018) ‘Devs weigh in on the best ways to use (but not abuse) procedural generation’. Game Developer. March 12 2018. https://www.gamedeveloper.com/design/devs-weigh-in-on-the-best-ways-to-use-but-not-abuse-procedural-generation 
+Graft, Kris (2018) ‘Devs weigh in on the best ways to use (but not abuse) procedural generation’. _Game Developer_. March 12 2018. https://www.gamedeveloper.com/design/devs-weigh-in-on-the-best-ways-to-use-but-not-abuse-procedural-generation 
 
-Harper, Todd (2011) ‘Rules, Rhetoric and Genre: Procedural Rhetoric in Persona 3’. Games and Culture. 6 (5) 395-413. < https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675>
+Harper, Todd (2011) ‘Rules, Rhetoric and Genre: Procedural Rhetoric in Persona 3’. _Games and Culture_. 6 (5) 395-413. < https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675>
 
-Heasley, Colin & Emma Brewer (2019) ‘Public Disgrace Generator’. McSweeney’s Internet Tendency. July 9th 2019. Available from: <https://www.mcsweeneys.net/articles/public-disgrace-generator>
+Heasley, Colin & Emma Brewer (2019) ‘Public Disgrace Generator’. _McSweeney’s Internet Tendency_. July 9th 2019. Available from: <https://www.mcsweeneys.net/articles/public-disgrace-generator>
 
-Howe, Daniel (2020) ‘Scripting Rita’. Observable. <https://observablehq.com/@dhowe/riscript>
+Howe, Daniel (2020) ‘Scripting Rita’. _Observable_. <https://observablehq.com/@dhowe/riscript>
 
-Howe, Ru (2008) ‘Indecision! An interactive vlog story from Wed 23 July 2008 – Twittervlog #178’, YouTube. <https://www.youtube.com/watch?v=VtQg_LCq_T8>
+Howe, Ru (2008) ‘Indecision! An interactive vlog story from Wed 23 July 2008 – Twittervlog #178’, _YouTube_. <https://www.youtube.com/watch?v=VtQg_LCq_T8>
 
-Jensen, Jens (2008) ‘Interactive Television – A Brief Media History’. In Proceedings of the 6th European Conference of Changing Television Environments, EuroITV 2008, Salzburg, Austria, July 3-4, pp. 1-10. <http://dx.doi.org/10.1007/978-3-540-69478-6_1> 
+Jensen, Jens (2008) ‘Interactive Television – A Brief Media History’. In _Proceedings of the 6th European Conference of Changing Television Environments_, EuroITV 2008, Salzburg, Austria, July 3-4, pp. 1-10. <http://dx.doi.org/10.1007/978-3-540-69478-6_1> 
 
-Kazemi, Darius (2014) Corpora [Code: Javascript] <https://github.com/dariusk/corpora>
+Kazemi, Darius (2014) _Corpora_ [Code: Javascript] <https://github.com/dariusk/corpora>
 
-Klimas, Chris et al (2009) Twine [Code: Html] <https://twinery.org/> 
+Klimas, Chris et al (2009) _Twine_ [Code: Html] <https://twinery.org/> 
 
-L2 Cyber Security Solutions (2018) ‘Identity Theft Enabled by Fun Quizzes’. L2 Cyber Security. August 3rd 2018. Available from: <https://www.l2cybersecurity.com/identity-theft-enabled-fun-quizzes/> 
+L2 Cyber Security Solutions (2018) ‘Identity Theft Enabled by Fun Quizzes’. _L2 Cyber Security_. August 3rd 2018. Available from: <https://www.l2cybersecurity.com/identity-theft-enabled-fun-quizzes/> 
 
-MacFaddin, Colin (2020) ‘How to write with artificial intelligence’. Medium. April 9th 2020. Available from: <https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3> 
+MacFaddin, Colin (2020) ‘How to write with artificial intelligence’. _Medium_. April 9th 2020. Available from: <https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3> 
 
-Master of the Land (2018) by Pseudavid [Game: PC & Web Browser] <https://pseudavid.itch.io/the-master-of-the-land> 
+_Master of the Land_ (2018) by Pseudavid [Game: PC & Web Browser] <https://pseudavid.itch.io/the-master-of-the-land> 
 
-Morwood, Claire (ND) ‘A Bitsy Tutorial’, Shimmerwitch. <https://www.shimmerwitch.space/bitsyTutorial.html>
+Morwood, Claire (ND) ‘A Bitsy Tutorial’, _Shimmerwitch_. <https://www.shimmerwitch.space/bitsyTutorial.html>
 
-Nelson, Paul (2015) ‘Designing Branching Narrative’, The Story Element. February 11th 2015. Available from: <https://thestoryelement.wordpress.com/2015/02/11/designing-branching-narrative/> 
+Nelson, Paul (2015) ‘Designing Branching Narrative’, _The Story Element_. February 11th 2015. Available from: <https://thestoryelement.wordpress.com/2015/02/11/designing-branching-narrative/> 
 
-Newitz, Annalee (2016) ‘Movie written by algorithm turns out to be hilarious and intense’ [online]. Ars Technica. 9 June. Available from: http://web.archive.org/web/20200114221225/https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/
+Newitz, Annalee (2016) ‘Movie written by algorithm turns out to be hilarious and intense’ [online]. _Ars Technica_. 9 June. Available from: http://web.archive.org/web/20200114221225/https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/
 
-Perron, Bernard, Carl Therrien, Dominic Arsenault, Martin Picard & Guilliaume Roux-Girard. (2004) ‘History and Theory of Early Interactive Cinema’, Ludi Cine. Available at: https://www.ludicine.ca/cin-ma-interactif
+Patrick, Stephanie (2021) ‘You get to stop him! Gendered violence and interactive witnessing in Netflix’s Kimmy vs the Reverend’ in _Critical Studies in Television: The International Journal of Television Studies_, 16 (1). Available at: <https://doi.org/10.1177/1749602020976914>
 
-Perron, Bernard, Dominic Arsenault, Martin Picard & Carl Therrien. (2008) ‘Methodological questions in “interactive film studies”’, New Review of Film and Television Studies, 6 (3), pp. 233–252. doi: https://doi.org/10.1080/17400300802418552
+Perron, Bernard, Carl Therrien, Dominic Arsenault, Martin Picard & Guilliaume Roux-Girard. (2004) ‘History and Theory of Early Interactive Cinema’, _Ludi Cine_. Available at: https://www.ludicine.ca/cin-ma-interactif
+
+Perron, Bernard, Dominic Arsenault, Martin Picard & Carl Therrien. (2008) ‘Methodological questions in “interactive film studies”’, _New Review of Film and Television Studies_, 6 (3), pp. 233–252. doi: https://doi.org/10.1080/17400300802418552
 
 Persona 5 (2016) by Atlus [Game: PS3 & PS4] Japan: Atlus & Sony 
 
-Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). Dialogue Across Media. John Benjamins: Amsterdam & Philadelphia. pp. 179–202.
+Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). _Dialogue Across Media_. John Benjamins: Amsterdam & Philadelphia. pp. 179–202.
 Poem Generator (2017) <https://www.poem-generator.org.uk/>
 
-Pseudavid (2018) ‘The Master of the Land: A Confession’, The Master of the Land Devlog. <https://pseudavid.itch.io/the-master-of-the-land/devlog/58608/the-master-of-the-land-a-confession> 
+Pseudavid (2018) ‘The Master of the Land: A Confession’, _The Master of the Land Devlog_. <https://pseudavid.itch.io/the-master-of-the-land/devlog/58608/the-master-of-the-land-a-confession> 
 
-Restless (2018) by Emily Short & Tea Powered Games [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
+_Restless_ (2018) by Emily Short & Tea Powered Games [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
 
 Salter, Anastasia and Stuart Moulthrop (2021), Twining: A Critical and Creative Approach to Hypertext Narratives. Amhurst, Massachusetts: Amhurst College Press <https://doi.org/10.3998/mpub.12255695>  
 
-Shane, Janelle (2020) AI Weirdness. <https://aiweirdness.com/>  
+Shane, Janelle (2020) _AI Weirdness_. <https://aiweirdness.com/>  
 
-Shane, Janelle (2020) You Look Like a Thing and I Love You. Wildfire: London.
+Shane, Janelle (2020) _You Look Like a Thing and I Love You_. Wildfire: London.
 
-Sherlock Holmes Mysteries (2018) by Ilya Platanov [Game: Google Assistant] <https://assistant.google.com/services/a/uid/000000b0ff87b6b1?hl=en-US.>
+_Sherlock Holmes Mysteries_ (2018) by Ilya Platanov [Game: Google Assistant] <https://assistant.google.com/services/a/uid/000000b0ff87b6b1?hl=en-US.>
 
-Short, Emily (2019) ‘Storylets: You Want Them’. Emily Short’s Interactive Storytelling: Narrative in Games and New Media. 29th November 2019. <https://emshort.blog/2019/11/29/storylets-you-want-them/> 
+Short, Emily (2019) ‘Storylets: You Want Them’. _Emily Short’s Interactive Storytelling: Narrative in Games and New Media_. 29th November 2019. <https://emshort.blog/2019/11/29/storylets-you-want-them/> 
 
-Short, Emily (2020) ‘Mailbag: Development Process for Storylet-based Interactive Fiction’. Emily Short’s Interactive Storytelling: Narrative in Games and New Media. 18th February 2020. <https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/>
+Short, Emily (2020) ‘Mailbag: Development Process for Storylet-based Interactive Fiction’. _Emily Short’s Interactive Storytelling: Narrative in Games and New Media_. 18th February 2020. <https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/>
 
-Stokes, Patricia D. (2006) Creativity from Constraint: The Psychology of Breakthrough, Springer: New York.
+Stokes, Patricia D. (2006) _Creativity from Constraint: The Psychology of Breakthrough_, Springer: New York.
 
-Subject and Subjectivity (2017) by Quinn Kybartas & LabLabLab [Game: PC, Mac & Web Browser] Montreal, Canada: LabLabLab <https://tineola.itch.io/subject-and-subjectivity> 
+_Subject and Subjectivity_ (2017) by Quinn Kybartas & LabLabLab [Game: PC, Mac & Web Browser] Montreal, Canada: LabLabLab <https://tineola.itch.io/subject-and-subjectivity> 
 
-Thomét, Michael. (2018) Trice. [Code: Twine & Javascript] <https://github.com/incobalt/Trice>  
+Thomét, Michael. (2018) _Trice_. [Code: Twine & Javascript] <https://github.com/incobalt/Trice>  
 
-Thorne, Sarah. (2020) ‘Hey Siri, Tell Me a Story: Digital Storytelling and AI Authorship’. Convergence: The International Journal of Research into New Media Technologies, April 2020. DOI.org (Crossref), [doi:10.1177/1354856520913866](https://journals.sagepub.com/doi/abs/10.1177/1354856520913866?journalCode=cona). 1-16.
+Thorne, Sarah. (2020) ‘Hey Siri, Tell Me a Story: Digital Storytelling and AI Authorship’. _Convergence: The International Journal of Research into New Media Technologies_, April 2020. DOI.org (Crossref), [doi:10.1177/1354856520913866](https://journals.sagepub.com/doi/abs/10.1177/1354856520913866?journalCode=cona). 1-16.
 
-Todorovi, Vladimir. (2019) ‘Wandering Machines: Narrativity in Generative Art’. In Journal of Science and Technology in the Arts (11, 2) 50-58.
+Todorovi, Vladimir. (2019) ‘Wandering Machines: Narrativity in Generative Art’. In _Journal of Science and Technology in the Arts_ (11, 2) 50-58.
 
-Togelius, Julian (2020) ‘A very short history of some times we solved AI’. In Togelius: Better playing through algorithms. August 3rd 2020. <http://togelius.blogspot.com/2020/08/a-very-short-history-of-some-times-we.html>
+Togelius, Julian (2020) ‘A very short history of some times we solved AI’. In _Togelius: Better playing through algorithms_. August 3rd 2020. <http://togelius.blogspot.com/2020/08/a-very-short-history-of-some-times-we.html>
 
-Various. ‘Sherlock Mysteries: SHCD Inspired Game for Google Assistant’. In Board Game Geek, Nov. 2018. <https://boardgamegeek.com/thread/2086025/sherlock-mysteries-shcd-inspired-game-google-assis>
+Various. ‘Sherlock Mysteries: SHCD Inspired Game for Google Assistant’. In _Board Game Geek_, Nov. 2018. <https://boardgamegeek.com/thread/2086025/sherlock-mysteries-shcd-inspired-game-google-assis>
 
-Vincent, James (2020) ‘OpenAI’s Latest Breakthrough is Astonishingly Powerful, but Still Fighting its Flaws’. In The Verge. July 30th 2020. <https://www.theverge.com/21346343/gpt-3-explainer-openai-examples-errors-agi-potential>
+Vincent, James (2020) ‘OpenAI’s Latest Breakthrough is Astonishingly Powerful, but Still Fighting its Flaws’. In _The Verge_. July 30th 2020. <https://www.theverge.com/21346343/gpt-3-explainer-openai-examples-errors-agi-potential>
 
-Vinge, Vernor (1993) ‘The Coming Technological Singularity: How to Survive in the Post-Human Era’ in Vision-21, NASA, Westlake, Ohio, pp. 11–23.
+Vinge, Vernor (1993) ‘The Coming Technological Singularity: How to Survive in the Post-Human Era’ in _Vision-21_, NASA, Westlake, Ohio, pp. 11–23.
 <https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19940022855.pdf>
 
-Watch_Dogs Legion (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
+_Watch_Dogs Legion_ (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
 
 # Resources
 
