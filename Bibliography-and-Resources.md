@@ -19,6 +19,8 @@ Bilbrey, Katie (2018) ‘Our Precious Future’ in _WattPad_, Dec 2018. <https:/
 
 Bogost, Ian (2007) _Persuasive Games: The Expressive Power of Videogames_, Cambridge, MA, USA: The MIT Press.
 
+Boudreau, Ian (2020) ‘Black Mirror: Bandersnatch is literally a Twine game’, _PC Games N_, 29 March 2020. <https://www.pcgamesn.com/black-mirror/charlie-brooker-twine> 
+
 Brown, Tom B.; Mann, Benjamin; Ryder, Nick; Subbiah, Melanie; Kaplan, Jared; Dhariwal, Prafulla; Neelakantan, Arvind; Shyam, Pranav; Sastry, Girish; Askell, Amanda; Agarwal, Sandhini; Herbert-Voss, Ariel; Krueger, Gretchen; Henighan, Tom; Child, Rewon; Tamesh, Aditya; Ziegler, Daniel M.; Wu, Jeffrey; Winter, Clemens; Hesse, Christopher; Chen, Mark; Sigler, Eric; Litwin, Mateusz; Gray, Scott; Chess, Benjamin; Clark, Jack; Berner, Christopher; McCandlish, Sam; Radford, Alec; Sutskever, Ilya; Amodel, Dario (2020) ‘Language Models are Few-Shot Learners’. _ArXiv_ (online): Cornell University. <https://arxiv.org/abs/2005.14165>
 
 Clark, Lynda (2022) ‘All The Small Things: Depicting the Randomisation of Grief in (Digital) Short Fiction’, _Short Fiction in Theory and Practice_. (Forthcoming).
