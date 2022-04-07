@@ -49,6 +49,8 @@ Le Doux, Adam (2017) _Bitsy_. [Code: HTML5] <https://ledoux.itch.io/bitsy>
 
 England, Liz & Horneman, Jurie (2015) _Mainframe_. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
 
+Fischbach, Mark (2019) ‘A Heist with Markiplier’. _YouTube_. 30 October 2019. <https://www.youtube.com/watch?v=9TjfkXmwbTs>
+
 Friedberg, Anne (1991) ‘”Cut-ups”: A Synema of the text’. In _William S. Burroughs at the Front: Critical Reception, 1959-1989_. Carbondale: Southern Illinois University Press. pp. 169-174.
 
 Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters’. _Gamasutra_. January 12th 2016. <https://www.gamasutra.com/view/news/263303/3_lessons_on_procedural_storytelling_from_Moon_Hunters.php> 
@@ -191,6 +193,10 @@ _Watch_Dogs Legion_ (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisof
 [The Ultimate Character Questionnaire](https://www.novel-software.com/theultimatecharacterquestionnaire)
 
 ## Interactive TV
+[Adding End Screens to YouTube videos](https://support.google.com/youtube/answer/6388789)
+
+[Adding Info Cards to YouTube videos](https://support.google.com/youtube/answer/6140493)
+
 [Ludi Ciné](https://www.ludicine.ca/en)
 
 ## Text Generation
