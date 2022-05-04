@@ -14,11 +14,11 @@ Creativity Amplification is always:
 * Open-ended
 
 It's Creativity Amplification if it:
-•	Makes use of **emerging technologies**
-•	Permits **new forms of creative expression**
-•	Allows **existing forms of creative expression to develop** more easily/faster/with greater complexity etc
-•	Focuses on **applying existing skills and knowledge**
-•	**Does not require extensive coding skills or specialist hardware**
+* Makes use of **emerging technologies**
+* Permits **new forms of creative expression**
+* Allows **existing forms of creative expression to develop** more easily/faster/with greater complexity etc
+* Focuses on **applying existing skills and knowledge**
+* **Does not require extensive coding skills or specialist hardware**
 
 # Toolkits Overview
 
