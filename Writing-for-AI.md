@@ -1,6 +1,6 @@
 An introductory guide for game writers and makers. PDF version available [here](https://github.com/IngameDundee/CreativityAmplification/blob/main/Toolkits/Writing%20for%20AI.pdf).
 
-# 1 Introduction
+# 1. Introduction
 This toolkit is intended for aspiring games writers and makers. The guide assumes some level of technical understanding and a grasp of the fundamentals of writing in general and for interactive formats in particular, but is aimed at writers with limited or no coding knowledge. 
 
 The approaches outlined in this guide are by no means exhaustive or prescriptive and are instead intended as a starting point for those wanting to embark on an exploration of this fascinating emerging form of interactive writing. The main focus here is on conversational narrative games, although some techniques and tools could be equally applicable to other formats.
