@@ -48,7 +48,7 @@ Jens F. Jensen (2008) ‘Interactive Television – A Brief Media History’ in 
 
 The earliest known interactive film is Radúz Činčera’s Kinautomat (One Man and his House in the English dub) screened in 1967, and inviting the audience to cast their votes for the direction the story should take via coloured buttons on their seats. It was hugely popular, but despite this, sank into obscurity along with interactive film as a genre. This has happened several more times with each iteration of interactive film and TV – _**FMV**_ (Full Motion Video) games in the mid-nineties, increasingly intricate DVD menus with game-like elements, and various other attempts at interactive cinema events – each format saw a brief boom followed by a longer bust. With the release of Charlie Brooker’s Bandersnatch via Netflix in 2019, it seems that technology has finally caught up with creators’ ambitions, and this time around interactive film and TV is here to stay. For a full history and database of early interactive cinema, [Ludi Cine](https://www.ludicine.ca/cin-ma-interactif) is well worth a look.
 
-While this toolkit focuses on branching narrative, this is not necessarily the only way television will be interactive in the future. Companies such as Charisma AI are [working on making characters that viewers can interact with through conversation](https://charisma.ai/showcase). To learn more about writing for this kind of technology, you may wish to read the [Writing for AI Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI). 
+While this toolkit focuses on _**[branching narrative](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#branching-narrative-branches)_**, this is not necessarily the only way television will be interactive in the future. Companies such as Charisma AI are [working on making characters that viewers can interact with through conversation](https://charisma.ai/showcase). To learn more about writing for this kind of technology, you may wish to read the [Writing for AI Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI). 
 
 ## 2.1 Examples
 The following section provides a few examples of interactive television. Note that some exist purely on the web, while others are viewable via streaming services or more conventional television channels.
@@ -191,15 +191,15 @@ Download the videos and using one of the free video tools suggested, add subtitl
 Filming your own footage has both advantages and disadvantages. A major advantage is that you can write your script and then tailor the footage to suit it. A fairly significant disadvantage is that its time consuming and requires a whole additional skill set which you may not have. That being said, this is a learning project, not an Oscar contender! Therefore, you can use a smart phone, and, if you’re not comfortable being in front of the camera yourself, use props or toys as characters. (See [Adam and Joe’s recreation of the film _Se7en_ with cuddly toys](https://youtu.be/2X7mL6Vywxk) as an example). Similarly, if you aren’t comfortable voice acting, use an AI text-to-speech voice such as Amazon’s [Polly](https://aws.amazon.com/polly/?p=ft&c=ml&z=3).
 
 ### 3.2.1 Writing Scripts for Interactive TV
-Writing a script for an interactive TV or film narrative is often similar to writing for a branching narrative game, and so the all the usual tips for that apply here. Paul Nelson’s guide offers some basics, but in brief, the main things to remember are: 
+Writing a script for an interactive TV or film narrative is often similar to writing for a branching narrative game, and so the all the usual tips for that apply here. [Paul Nelson’s guide](https://thestoryelement.wordpress.com/2015/02/11/designing-branching-narrative/) offers some basics, but in brief, the main things to remember are: 
 * Avoid including too many branches
 * Ensure it’s clear to your viewer/player what choice they are making (unless tricking them is part of the narrative!)
 * If you use variables, make sure to keep track of their names and functions
 
 Additional points to remember when writing specifically for interactive TV:
-*Avoid too many choices. Reading and watching has already split your viewer’s attention - adding too many choices into the mix is likely to overwhelm them. 
-*Keep choice text short – most of the choice information should be conveyed visually or implied through the scene the viewer has just watched.
-*Note timings – make sure you leave enough time for viewers to consider and make their choice. If you’re filming your own scenes, you may wish to leave a few seconds with no dialogue and little action at each choice point. Alternatively you could make a note to use a freeze frame or title card. 
+* Avoid too many choices. Reading and watching has already split your viewer’s attention - adding too many choices into the mix is likely to overwhelm them. 
+* Keep choice text short – most of the choice information should be conveyed visually or implied through the scene the viewer has just watched.
+* Note timings – make sure you leave enough time for viewers to consider and make their choice. If you’re filming your own scenes, you may wish to leave a few seconds with no dialogue and little action at each choice point. Alternatively you could make a note to use a freeze frame or title card. 
 
 As mentioned above, you may wish to expand on your initial sketch, or this script may be your starting point. Begin as simply as you can – it’s always easier to add complexity later rather than attempting to remove it after creating lots of inter-dependent parts!
 
