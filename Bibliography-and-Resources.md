@@ -167,6 +167,8 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Ink](https://www.inklestudios.com/ink/web-tutorial/)
 
+[MakerBox](https://www.bbc.co.uk/makerbox)
+
 [Richcast](https://www.richcast.com/)
 
 [Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/) (now defunct, provided for reference only, please see Expressionist or Charisma as working alternatives)
