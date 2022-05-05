@@ -12,7 +12,7 @@ BBC (2021) _Script Library_. UK: BBC Writers Room. <https://www.bbc.co.uk/writer
 
 BBC (2019) ‘Click 1000: The Future of Television’, _BBC Click_, BBC News, 6 July 2019. <https://www.bbc.co.uk/taster/pilots/click1000>
 
-BBC (2019) ‘His Dark Materials: Discover Your Daemon’, BBC Connected Studio. <https://storyplayer.pilots.bbcconnectedstudio.co.uk/experience/HDMadventure>
+BBC (2019) ‘His Dark Materials: Discover Your Daemon’, _BBC Connected Studio_. <https://storyplayer.pilots.bbcconnectedstudio.co.uk/experience/HDMadventure>
 
 Benjamin et al. (2016) _Sunspring_. Docdroid. Available from: <https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf>
 
