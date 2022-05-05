@@ -238,11 +238,11 @@ Your initial script is now complete. You’ll now need to create your scenes usi
 
 Once you have your footage, edit it as required with editing software. The next steps will depend on your chosen platform.
 
-On YouTube, you will need to upload the clips with names that will work as choices, since this is all that will be visible to the user when using the End Screen function. So, in our example, the Scene 1 video would be something like: “Interactive Miss Muffet”, while A and B would be ‘Loves the spider’ and ‘Hates the spider’ respectively.
+On [YouTube](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#231-youtube), you will need to upload the clips with names that will work as choices, since this is all that will be visible to the user when using the End Screen function. So, in our example, the Scene 1 video would be something like: “Interactive Miss Muffet”, while A and B would be ‘Loves the spider’ and ‘Hates the spider’ respectively.
 
-In StoryFormer, you’ll need to upload the videos using the Upload Ingester and then add them to your story nodes using Representations > Add Media.
+In [StoryFormer](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#232-storyformer), you’ll need to upload the videos using the Upload Ingester and then add them to your story nodes using Representations > Add Media.
 
-In Twine, you’ll need to create a folder called ‘videos’ or something similar within your Twine project folder, and link to them using the ‘video src’ html code.
+In [Twine](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#233-twine), you’ll need to create a folder called ‘videos’ or something similar within your Twine project folder, and link to them using the ‘video src’ html code.
 
 Refer to each tool’s individual guidelines for more information. 
 
