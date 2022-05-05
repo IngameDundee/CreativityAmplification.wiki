@@ -43,8 +43,53 @@ This toolkit focusses on this final most game-like variant of Interactive TV. De
 ***
 >“…interactive television is a form of television that also bases itself on actual physical interaction with the media in the form of choices, decisions, and communicative input.”
 
-Jens F. Jensen (2008) ‘Interactive Television – A Brief Media History’ in Proceedings of the 6th European Conference of Changing Television Environments
+Jens F. Jensen (2008) ‘Interactive Television – A Brief Media History’ in [Proceedings of the 6th European Conference of Changing Television Environments](http://dx.doi.org/10.1007/978-3-540-69478-6_1)
 ***
+
+The earliest known interactive film is Radúz Činčera’s Kinautomat (One Man and his House in the English dub) screened in 1967, and inviting the audience to cast their votes for the direction the story should take via coloured buttons on their seats. It was hugely popular, but despite this, sank into obscurity along with interactive film as a genre. This has happened several more times with each iteration of interactive film and TV – _**FMV**_ (Full Motion Video) games in the mid-nineties, increasingly intricate DVD menus with game-like elements, and various other attempts at interactive cinema events – each format saw a brief boom followed by a longer bust. With the release of Charlie Brooker’s Bandersnatch via Netflix in 2019, it seems that technology has finally caught up with creators’ ambitions, and this time around interactive film and TV is here to stay. For a full history and database of early interactive cinema, [Ludi Cine](https://www.ludicine.ca/cin-ma-interactif) is well worth a look.
+
+While this toolkit focuses on branching narrative, this is not necessarily the only way television will be interactive in the future. Companies such as Charisma AI are [working on making characters that viewers can interact with through conversation](https://charisma.ai/showcase). To learn more about writing for this kind of technology, you may wish to read the [Writing for AI Toolkit](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-AI). 
+
+## 2.1 Examples
+The following section provides a few examples of interactive television. Note that some exist purely on the web, while others are viewable via streaming services or more conventional television channels.
+
+### 2.1.1 [Minecraft Story Mode](https://www.netflix.com/gb/title/80227995)
+
+_Available via:_ Netflix
+
+_Creator:_ Telltale Games
+
+_Premise:_ The viewer-player takes on the role of a member of a building team on their way to a competition. 
+
+_Approach:_ This is a direct conversion of a story-based videogame to an interactive television program. Because of this, it was not made specifically for television viewing and play and this causes various issues. For example, scenes where in the game version the player would fully control the avatar and collect items are either removed altogether, or replaced with a brief choice screen. This makes the narrative seem disjointed in places and spoils the pacing. However, it also means that there are some more complex features not usually found in interactive TV and film, such as choosing the appearance of the player-character and an inventory of items. 
+ 
+### 2.1.2 [Life Moves Pretty Fast](https://player.stornaway.io/watch/2e7fa24e)  
+
+_Available via:_ Web (link above)
+
+_Creator:_ Stornaway
+
+_Premise:_ It’s Wolfie’s birthday and he needs help deciding how to spend his time. 
+
+_Approach:_  A light-hearted, documentary style where Wolfie (Ru Howe) addresses the viewer directly. Howe previously created [similar works on YouTube](https://www.youtube.com/watch?v=VtQg_LCq_T8) using just his smart phone, demonstrating the possibilities of creating low budget interactive film and TV works. This piece is created using [Stornaway’s own custom interactive TV tool](https://www.stornaway.io/) which allows for more complex functionality such as recording variables.
+
+### 2.1.3. [Unbreakable Kimmy Schmidt: Kimmy vs the Reverend](https://www.netflix.com/gb/title/81131714)
+
+_Available via:_ Netflix
+
+_Creators:_ Director – Claire Scanlon, Writers – Tina Fey, Robert Carlock, Sam Means
+
+_Premise:_ Kimmy (Ellie Kemper) is getting married and discovers her former kidnapper is still holding another woman captive.  
+
+_Approach: _Variables are set and recalled later (for example, whatever wedding dress is chosen at the beginning is worn in the wedding scenes at the end). Generally, the viewer’s choices are simply presented as part of the narrative, although they are addressed directly if they make choices that are absolutely at odds with Kimmy’s personality. Therefore, while there is a degree of viewer freedom, this encouragement of roleplay is used to prevent Kimmy (whose personality is well established in previous non-interactive episodes) acting out of character. 
+
+***
+>“Netflix’s interactivity feature is employed in potentially transformative ways, providing a call-to-action to the show’s fans (for it rewards knowledge of the programme) while implicating its audience as both spectators and witnesses...”
+Stephanie Patrick (2021) ‘You get to stop him! Gendered violence and interactive witnessing in Netflix’s Kimmy vs the Reverend’ in [Critical Studies in Television: The International Journal of Television Studies](https://doi.org/10.1177/1749602020976914)
+***
+
+
+
 
 
 
