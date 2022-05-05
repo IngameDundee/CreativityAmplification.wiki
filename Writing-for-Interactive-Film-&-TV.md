@@ -195,6 +195,7 @@ Writing a script for an interactive TV or film narrative is often similar to wri
 * Avoid including too many branches
 * Ensure it’s clear to your viewer/player what choice they are making (unless tricking them is part of the narrative!)
 *If you use variables, make sure to keep track of their names and functions
+
 Additional points to remember when writing specifically for interactive TV:
 *Avoid too many choices. Reading and watching has already split your viewer’s attention - adding too many choices into the mix is likely to overwhelm them. 
 *Keep choice text short – most of the choice information should be conveyed visually or implied through the scene the viewer has just watched.
