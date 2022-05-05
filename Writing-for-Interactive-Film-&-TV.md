@@ -7,16 +7,16 @@ The approaches outlined in this guide are by no means exhaustive or prescriptive
 The remainder of this guide includes 4 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These additions can be mixed and matched along with those from other toolkits to build a custom collection of the resources needed. Words in **_bold italics_** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki#glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
 ### 1.1.1 In this Document
-**Section 2**
+[**Section 2**](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#2-what-is-interactive-film--tv)
 Describes what the guide means by interactive Film and TV, offers some examples of interactive Film and TV to read and play, and suggests some tools to create similar work.
 
-**Section 3**
+[**Section 3**](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#3-experiments-and-exercises)
 Suggests some experiments to undertake with the tools to increase your understanding.
 
-**Section 4**
+[**Section 4**](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#4-writing-process)
 Gives some more in depth tips on specific Interactive TV writing processes and concepts.
 
-**Section 5**
+[**Section 5**](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#5-what-next)
 Suggests how you might build on your experiments and offers some areas for further study.
 
 ### 1.1.2 Additional Documents
@@ -184,7 +184,7 @@ While the processes here are described linearly, the reality is that you will ne
 Review the videos in [this folder](https://drive.google.com/drive/folders/1IvVfhCOhUFTCZxK4JLCut264NSEgaXeV?usp=sharing).
 Don’t worry about the original context and order of the scenes. 
 Consider characters, setting, style, story and dialogue. Note whether your piece will use subtitles or voiceover, where you might use music and what style and tone that music will have.
-Write a short plan which describes how these three videos will be linked. Your story could be branching or linear, but there should be at least one choice point. (You may wish to read section 3.2 for further tips)
+Write a short plan which describes how these three videos will be linked. Your story could be branching or linear, but there should be at least one choice point. (You may wish to read section [3.2](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#32-original-work) for further tips)
 Download the videos and using one of the free video tools suggested, add subtitles, music or voiceover as set out in your plan.
 
 ## 3.2. Original Work
