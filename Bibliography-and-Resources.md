@@ -126,9 +126,8 @@ Short, Emily (2020) ‘Mailbag: Development Process for Storylet-based Interacti
 Short, Emily & Tea Powered Games (2018) _Restless_ [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
 
 Short, Emily (2000) Galatea [Game: Inform7, PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
-Stokes, Patricia D. (2006) _Creativity from Constraint: The Psychology of Breakthrough_, Springer: New York.
 
-_Subject and Subjectivity_ (2017) by Quinn Kybartas & LabLabLab [Game: PC, Mac & Web Browser] Montreal, Canada: LabLabLab <https://tineola.itch.io/subject-and-subjectivity> 
+Stokes, Patricia D. (2006) _Creativity from Constraint: The Psychology of Breakthrough_, Springer: New York.
 
 Thomét, Michael. (2018) _Trice_. [Code: Twine & Javascript] <https://github.com/incobalt/Trice>  
 
@@ -138,6 +137,12 @@ Todorovi, Vladimir. (2019) ‘Wandering Machines: Narrativity in Generative Art�
 
 Togelius, Julian (2020) ‘A very short history of some times we solved AI’. In _Togelius: Better playing through algorithms_. August 3rd 2020. <http://togelius.blogspot.com/2020/08/a-very-short-history-of-some-times-we.html>
 
+Ubisoft (2020) _Watch_Dogs Legion_ [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
+
+Ursu, M.F. et al. (2020) ‘Authoring Interactive Fictional Stories in Object-Based Media (OBM)’, in _IMX ’20_. IMX ’20: ACM International Conference on Interactive Media Experiences, Barcelona, Spain: ACM, pp. 127–137. <https://dl.acm.org/doi/10.1145/3391614.3393654>
+
+Ursu, Marian F., Maureen Thomas, Ian Kegel, Doug Williams, Mika Tuomola, Inga Lindstedt, Terence Wright, Andra Leurdijk, Vilmos Zsombori, Julia Sussner, Ulf Myrestam, Nina Hall (2008) ‘Interactive TV Narratives: Opportunities, progress and challenges’, in _ACM Transactions on Multimedia Computing, Communications and Applications_, (4, 4) 1-39. <https://doi.org/10.1145/1412196.1412198> 
+
 Various. ‘Sherlock Mysteries: SHCD Inspired Game for Google Assistant’. In _Board Game Geek_, Nov. 2018. <https://boardgamegeek.com/thread/2086025/sherlock-mysteries-shcd-inspired-game-google-assis>
 
 Vincent, James (2020) ‘OpenAI’s Latest Breakthrough is Astonishingly Powerful, but Still Fighting its Flaws’. In _The Verge_. July 30th 2020. <https://www.theverge.com/21346343/gpt-3-explainer-openai-examples-errors-agi-potential>
@@ -145,7 +150,7 @@ Vincent, James (2020) ‘OpenAI’s Latest Breakthrough is Astonishingly Powerfu
 Vinge, Vernor (1993) ‘The Coming Technological Singularity: How to Survive in the Post-Human Era’ in _Vision-21_, NASA, Westlake, Ohio, pp. 11–23.
 <https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19940022855.pdf>
 
-_Watch_Dogs Legion_ (2020) by Ubisoft [Game: PS4, PS5, Xbox, PC] Toronto: Ubisoft
+Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _Google Colab_. <https://colab.research.google.com/drive/1VLG8e7YSEwypxU-noRNhsv5dW4NfTGce> 
 
 # Resources
 
