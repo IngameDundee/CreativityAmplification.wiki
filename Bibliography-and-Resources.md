@@ -54,7 +54,9 @@ Doppio Games Ltd (2019) _The 3% Challenge_ [Game: Mobile, Amazon Alexa & Google 
 
 Le Doux, Adam (2017) _Bitsy_. [Code: HTML5] <https://ledoux.itch.io/bitsy> 
 
-England, Liz & Horneman, Jurie (2015) _Mainframe_. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
+England, Liz & Jurie Horneman (2015) _Mainframe_. [Game: Choba/React/Python, Web] < http://mainframe.intelligent-artifice.com/> 
+
+Fischbach, Mark (2022) ‘In Space with Markiplier’. YouTube. 18 March 2022. <https://www.youtube.com/watch?v=wfdMicitgnA> 
 
 Fischbach, Mark (2019) ‘A Heist with Markiplier’. _YouTube_. 30 October 2019. <https://www.youtube.com/watch?v=9TjfkXmwbTs>
 
