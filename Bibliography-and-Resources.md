@@ -82,15 +82,15 @@ Kazemi, Darius (2014) _Corpora_ [Code: Javascript] <https://github.com/dariusk/c
 
 Klimas, Chris et al (2009) _Twine_ [Code: Html] <https://twinery.org/> 
 
-L2 Cyber Security Solutions (2018) ‘Identity Theft Enabled by Fun Quizzes’. _L2 Cyber Security_. August 3rd 2018. Available from: <https://www.l2cybersecurity.com/identity-theft-enabled-fun-quizzes/> 
+Kybartas, Quinn & LabLabLab (2017) Subject and Subjectivity [Game: PC, Mac & Web Browser] Montreal, Canada: LabLabLab <https://tineola.itch.io/subject-and-subjectivity> 
 
-MacFaddin, Colin (2020) ‘How to write with artificial intelligence’. _Medium_. April 9th 2020. Available from: <https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3> 
+L2 Cyber Security Solutions (2018) ‘Identity Theft Enabled by Fun Quizzes’. _L2 Cyber Security_. August 3rd 2018. Available from: <https://www.l2cybersecurity.com/identity-theft-enabled-fun-quizzes/> 
 
 MixedBag (2018) _Avery_ [Game: Mobile] Torino, Italy: IBM  <http://mixedbag.it/portfolio/avry/>
 
-_Master of the Land_ (2018) by Pseudavid [Game: PC & Web Browser] <https://pseudavid.itch.io/the-master-of-the-land> 
-
 Morwood, Claire (ND) ‘A Bitsy Tutorial’, _Shimmerwitch_. <https://www.shimmerwitch.space/bitsyTutorial.html>
+
+Naylor, Molly (2022) ‘5 common scriptwriting mistakes (and how to avoid them)’. National Centre for Writing, 16th March 2022. <https://nationalcentreforwriting.org.uk/article/5-common-scriptwriting-mistakes-and-how-to-fix-them/>
 
 Nelson, Paul (2015) ‘Designing Branching Narrative’, _The Story Element_. February 11th 2015. Available from: <https://thestoryelement.wordpress.com/2015/02/11/designing-branching-narrative/> 
 
@@ -102,14 +102,14 @@ Perron, Bernard, Carl Therrien, Dominic Arsenault, Martin Picard & Guilliaume Ro
 
 Perron, Bernard, Dominic Arsenault, Martin Picard & Carl Therrien. (2008) ‘Methodological questions in “interactive film studies”’, _New Review of Film and Television Studies_, 6 (3), pp. 233–252. doi: https://doi.org/10.1080/17400300802418552
 
-Persona 5 (2016) by Atlus [Game: PS3 & PS4] Japan: Atlus & Sony 
-
 Piwek, Paul (2017) ‘Dialogue with Computers: Dialogue games in action’. In J Mildorf & B Thomas (eds). _Dialogue Across Media_. John Benjamins: Amsterdam & Philadelphia. pp. 179–202.
 Poem Generator (2017) <https://www.poem-generator.org.uk/>
 
-Pseudavid (2018) ‘The Master of the Land: A Confession’, _The Master of the Land Devlog_. <https://pseudavid.itch.io/the-master-of-the-land/devlog/58608/the-master-of-the-land-a-confession> 
+Poem Generator (2017) <https://www.poem-generator.org.uk/>
 
-_Restless_ (2018) by Emily Short & Tea Powered Games [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
+Pseudavid (2018) _Master of the Land_ [Game: PC & Web Browser] <https://pseudavid.itch.io/the-master-of-the-land> 
+
+Pseudavid (2018) ‘The Master of the Land: A Confession’, _The Master of the Land Devlog_. <https://pseudavid.itch.io/the-master-of-the-land/devlog/58608/the-master-of-the-land-a-confession> 
 
 Salter, Anastasia and Stuart Moulthrop (2021), Twining: A Critical and Creative Approach to Hypertext Narratives. Amhurst, Massachusetts: Amhurst College Press <https://doi.org/10.3998/mpub.12255695>  
 
@@ -123,6 +123,9 @@ Short, Emily (2019) ‘Storylets: You Want Them’. _Emily Short’s Interactive
 
 Short, Emily (2020) ‘Mailbag: Development Process for Storylet-based Interactive Fiction’. _Emily Short’s Interactive Storytelling: Narrative in Games and New Media_. 18th February 2020. <https://emshort.blog/2020/02/18/mailbag-development-process-for-storylet-based-interactive-fiction/>
 
+Short, Emily & Tea Powered Games (2018) _Restless_ [Game: PC & Mac] Oxford, UK: Emily Short <https://inthewalls.itch.io/restless>
+
+Short, Emily (2000) Galatea [Game: Inform7, PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
 Stokes, Patricia D. (2006) _Creativity from Constraint: The Psychology of Breakthrough_, Springer: New York.
 
 _Subject and Subjectivity_ (2017) by Quinn Kybartas & LabLabLab [Game: PC, Mac & Web Browser] Montreal, Canada: LabLabLab <https://tineola.itch.io/subject-and-subjectivity> 
