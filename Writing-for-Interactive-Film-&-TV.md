@@ -81,7 +81,7 @@ _Creators:_ Director – Claire Scanlon, Writers – Tina Fey, Robert Carlock, S
 
 _Premise:_ Kimmy (Ellie Kemper) is getting married and discovers her former kidnapper is still holding another woman captive.  
 
-_Approach: _Variables are set and recalled later (for example, whatever wedding dress is chosen at the beginning is worn in the wedding scenes at the end). Generally, the viewer’s choices are simply presented as part of the narrative, although they are addressed directly if they make choices that are absolutely at odds with Kimmy’s personality. Therefore, while there is a degree of viewer freedom, this encouragement of roleplay is used to prevent Kimmy (whose personality is well established in previous non-interactive episodes) acting out of character. 
+_Approach:_ Variables are set and recalled later (for example, whatever wedding dress is chosen at the beginning is worn in the wedding scenes at the end). Generally, the viewer’s choices are simply presented as part of the narrative, although they are addressed directly if they make choices that are absolutely at odds with Kimmy’s personality. Therefore, while there is a degree of viewer freedom, this encouragement of roleplay is used to prevent Kimmy (whose personality is well established in previous non-interactive episodes) acting out of character. 
 
 ***
 >“Netflix’s interactivity feature is employed in potentially transformative ways, providing a call-to-action to the show’s fans (for it rewards knowledge of the programme) while implicating its audience as both spectators and witnesses...”
