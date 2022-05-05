@@ -2,9 +2,9 @@
 
 AI and Games (2020) ‘How Watch Dogs: Legion’s “Play as Anyone” Simulation Works’. _AI and Games_. [YouTube] <https://www.youtube.com/watch?v=SXn_c-HM0Vk>
 
-Armstrong, Mike, Sally Bowman, Matthew Brooks, Andy Brown, Juliette Carter, Andy Jones, Max Leonard and Thomas Preece (2019) ‘Taking Object-Based Media from the Research Environment into Mainstream Production’, in IBC2019. International Broadcasting Conference 2019, IBC. Available at: <https://www.ibc.org/download?ac=10517>
+Armstrong, Mike, Sally Bowman, Matthew Brooks, Andy Brown, Juliette Carter, Andy Jones, Max Leonard and Thomas Preece (2019) ‘Taking Object-Based Media from the Research Environment into Mainstream Production’, in _IBC2019_. International Broadcasting Conference 2019, IBC. Available at: <https://www.ibc.org/download?ac=10517>
 
-Atlus (2016) Persona 5 [Game: PS3 & PS4] Japan: Atlus & Sony
+Atlus (2016) _Persona 5_ [Game: PS3 & PS4] Japan: Atlus & Sony
 
 Austin, Nate (2021) ‘Procgen in Wildermyth: Storytelling’. _YouTube_. July 15th 2021. <https://www.youtube.com/watch?v=A5BGDbLFRrE> 
 
