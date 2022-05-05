@@ -1,17 +1,18 @@
 # Bibliography
 
-_The 3% Challenge_ (2019) Doppio Games Ltd [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
-
 AI and Games (2020) ‘How Watch Dogs: Legion’s “Play as Anyone” Simulation Works’. _AI and Games_. [YouTube] <https://www.youtube.com/watch?v=SXn_c-HM0Vk>
 
-_Avery_ (2018) by MixedBag [Game: Mobile] Torino, Italy: IBM 
-<http://mixedbag.it/portfolio/avry/>
+Armstrong, Mike, Sally Bowman, Matthew Brooks, Andy Brown, Juliette Carter, Andy Jones, Max Leonard and Thomas Preece (2019) ‘Taking Object-Based Media from the Research Environment into Mainstream Production’, in IBC2019. International Broadcasting Conference 2019, IBC. Available at: <https://www.ibc.org/download?ac=10517>
+
+Atlus (2016) Persona 5 [Game: PS3 & PS4] Japan: Atlus & Sony
 
 Austin, Nate (2021) ‘Procgen in Wildermyth: Storytelling’. _YouTube_. July 15th 2021. <https://www.youtube.com/watch?v=A5BGDbLFRrE> 
 
 BBC (2021) _Script Library_. UK: BBC Writers Room. <https://www.bbc.co.uk/writersroom/scripts>  
 
 BBC (2019) ‘Click 1000: The Future of Television’, _BBC Click_, BBC News, 6 July 2019. <https://www.bbc.co.uk/taster/pilots/click1000>
+
+BBC (2019) ‘His Dark Materials: Discover Your Daemon’, BBC Connected Studio. <https://storyplayer.pilots.bbcconnectedstudio.co.uk/experience/HDMadventure>
 
 Benjamin et al. (2016) _Sunspring_. Docdroid. Available from: <https://www.docdroid.net/lCZ2fPA/sunspring-final-pdf>
 
@@ -22,6 +23,8 @@ Bogost, Ian (2007) _Persuasive Games: The Expressive Power of Videogames_, Cambr
 Boudreau, Ian (2020) ‘Black Mirror: Bandersnatch is literally a Twine game’, _PC Games N_, 29 March 2020. <https://www.pcgamesn.com/black-mirror/charlie-brooker-twine> 
 
 Brown, Tom B.; Mann, Benjamin; Ryder, Nick; Subbiah, Melanie; Kaplan, Jared; Dhariwal, Prafulla; Neelakantan, Arvind; Shyam, Pranav; Sastry, Girish; Askell, Amanda; Agarwal, Sandhini; Herbert-Voss, Ariel; Krueger, Gretchen; Henighan, Tom; Child, Rewon; Tamesh, Aditya; Ziegler, Daniel M.; Wu, Jeffrey; Winter, Clemens; Hesse, Christopher; Chen, Mark; Sigler, Eric; Litwin, Mateusz; Gray, Scott; Chess, Benjamin; Clark, Jack; Berner, Christopher; McCandlish, Sam; Radford, Alec; Sutskever, Ilya; Amodel, Dario (2020) ‘Language Models are Few-Shot Learners’. _ArXiv_ (online): Cornell University. <https://arxiv.org/abs/2005.14165>
+
+Cardullo, Bert (1982) ‘Expressionism and the Real Cabinet of Dr Caligari’, Film Criticism, (6:2) 28-34. <https://www.jstor.org/stable/44018696> 
 
 Clark, Lynda (2022) ‘All The Small Things: Depicting the Randomisation of Grief in (Digital) Short Fiction’, _Short Fiction in Theory and Practice_. (Forthcoming).
 
@@ -44,6 +47,10 @@ Compton, Kate (2015) _Tracery_. [Code: JSON] <https://tracery.io/>
 Compton, Kate (ND) _Tutorial: Tracery_. <http://www.crystalcodepalace.com/traceryTut.html> 
 
 Cox, Dan (2021) ‘Working with Storylets in Harlowe (3.2 and later)’. _Digital Ephemera: Code, Commentary and Complaining_. 22nd January 2021. <https://videlais.com/2021/01/22/working-with-storylets-in-harlowe-3-2-and-later/> 
+
+Dimbleby, Kate (2022) ‘Creative Midwives and Story Islands: the Art of Mapping Interactive Stories’, Stornaway.io. <https://www.stornaway.io/the-secret-of-mapping-interactive-stories/>
+
+Doppio Games Ltd (2019) _The 3% Challenge_ [Game: Mobile, Amazon Alexa & Google Assistant] Portugal: Google & Amazon. <https://doppio.games/three-percent>
 
 Le Doux, Adam (2017) _Bitsy_. [Code: HTML5] <https://ledoux.itch.io/bitsy> 
 
@@ -76,6 +83,8 @@ Klimas, Chris et al (2009) _Twine_ [Code: Html] <https://twinery.org/>
 L2 Cyber Security Solutions (2018) ‘Identity Theft Enabled by Fun Quizzes’. _L2 Cyber Security_. August 3rd 2018. Available from: <https://www.l2cybersecurity.com/identity-theft-enabled-fun-quizzes/> 
 
 MacFaddin, Colin (2020) ‘How to write with artificial intelligence’. _Medium_. April 9th 2020. Available from: <https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3> 
+
+MixedBag (2018) _Avery_ [Game: Mobile] Torino, Italy: IBM  <http://mixedbag.it/portfolio/avry/>
 
 _Master of the Land_ (2018) by Pseudavid [Game: PC & Web Browser] <https://pseudavid.itch.io/the-master-of-the-land> 
 
