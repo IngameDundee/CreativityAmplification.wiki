@@ -40,3 +40,10 @@ Technically, the term ‘interactive TV’ covers a broad spectrum of services f
 
 This toolkit focusses on this final most game-like variant of Interactive TV. Definitions of Interactive Film are a little narrower, usually referring to a ‘pick-your-path’ type of narrative, although this may be via voting in a cinema, or individual selection of choices at home.
 
+***
+>“…interactive television is a form of television that also bases itself on actual physical interaction with the media in the form of choices, decisions, and communicative input.”
+Jens F. Jensen (2008) ‘Interactive Television – A Brief Media History’ in Proceedings of the 6th European Conference of Changing Television Environments
+***
+
+
+
