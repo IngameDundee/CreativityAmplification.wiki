@@ -6,7 +6,7 @@ The approaches outlined in this guide are by no means exhaustive or prescriptive
 ## 1.1 Using InGAME Toolkits
 The remainder of this guide includes 4 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These additions can be mixed and matched along with those from other toolkits to build a custom collection of the resources needed. Words in **_bold italics_** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki#glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
-### 1.1.1 In this Document
+### 1.1.1 In this Wiki
 [**Section 2**](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV#2-what-is-interactive-film--tv)
 Describes what the guide means by interactive Film and TV, offers some examples of interactive Film and TV to read and play, and suggests some tools to create similar work.
 
