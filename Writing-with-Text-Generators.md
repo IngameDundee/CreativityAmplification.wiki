@@ -257,13 +257,13 @@ Tanya Short, quoted in Kris Graft, (2018) ‘Devs weigh in on the best ways to u
 ***
 
 # 5 What Next?
-This toolkit has shown that text generation can be used as a prompt for non-interactive writing, as a creative form in its own right, or as a way of expanding and enhancing other forms of interactive text. 
+This toolkit has shown that text generation can be used as a prompt for non-interactive writing, as a creative form in its own right, or as a method of expanding and enhancing other forms of interactive text. 
 
 Some possible next steps include: 
 
-•	Reading some of the AI-Powered Case Studies as they make use of ‘fragments’ (which are essentially grammars) in order to vary and tailor AI dialogue, and use AI agents to inspire writing. 
-•	Taking a look at some of the ‘inspirations’ at the end of the [bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#inspiration), particularly [those associated with text generation](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#text-generation).
-•	Working through the [Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide) process with text gen as your **[Creativity Amplifier](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#creativity-amplifier)** to create your own generative piece. 
+* Reading some of the AI-Powered Case Studies as they make use of ‘fragments’ (which are essentially grammars) in order to vary and tailor AI dialogue, and use AI agents to inspire writing. 
+* Taking a look at some of the ‘inspirations’ at the end of the [bibliography](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#inspiration), particularly [those associated with text generation](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#text-generation).
+* Working through the [Quickstart Guide](https://github.com/IngameDundee/CreativityAmplification/wiki/Quickstart-Guide) process with text gen as your **[Creativity Amplifier](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#creativity-amplifier)** to create your own generative piece. 
 
 ***
 
