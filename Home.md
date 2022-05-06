@@ -55,6 +55,7 @@ Experiments which specifically explore techniques and processes for writing with
 Experiments which specifically explore techniques and processes for writing with and for text generation technologies.
 
 ## [Interactive Film and TV Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Interactive-Film-and-TV-Case-Studies)
+Experiments which specifically explore techniques, technologies, tools and processes for writing for interactive film and TV.
 
 # [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/)
 
