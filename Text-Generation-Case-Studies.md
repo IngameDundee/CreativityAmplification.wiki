@@ -19,7 +19,7 @@ A short demo illustrating potential usage of [Trice](https://github.com/incobalt
 ### Challenges
 •	Only available for Twine Sugarcube rather than the more beginner-friendly Harlowe. 
 
-•	Storing generated results to variables can prone to being accidentally overwritten due to the looping nature of the tool.
+•	Storing generated results to variables may mean they are accidentally overwritten due to the looping nature of the tool.
 
 •	Obviously this is only a demo piece, but the story is very simple: adding complexity dramatically increases the difficulty of using the tool with minimal code
 
