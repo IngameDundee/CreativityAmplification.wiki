@@ -64,8 +64,6 @@ Friedberg, Anne (1991) ‘”Cut-ups”: A Synema of the text’. In _William S.
 
 Francis, Bryant (2016) ‘3 lessons on procedural storytelling from Moon Hunters’. _Gamasutra_. January 12th 2016. <https://www.gamasutra.com/view/news/263303/3_lessons_on_procedural_storytelling_from_Moon_Hunters.php> 
 
-_Galatea_ (2000) by Emily Short [Game: PC & Web] Oxford, UK: Emily Short <https://ifdb.tads.org/viewgame?id=urxrv27t7qtu52lb>
-
 Graft, Kris (2018) ‘Devs weigh in on the best ways to use (but not abuse) procedural generation’. _Game Developer_. March 12 2018. https://www.gamedeveloper.com/design/devs-weigh-in-on-the-best-ways-to-use-but-not-abuse-procedural-generation 
 
 Harper, Todd (2011) ‘Rules, Rhetoric and Genre: Procedural Rhetoric in Persona 3’. _Games and Culture_. 6 (5) 395-413. < https://journals.sagepub.com/doi/pdf/10.1177/1555412011402675>
@@ -165,6 +163,8 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Expressionist](https://github.com/james-owen-ryan/expressionist)
 
+[Filmora](https://filmora.wondershare.net/filmora-video-editor.html)
+
 [Ink](https://www.inklestudios.com/ink/web-tutorial/)
 
 [MakerBox](https://www.bbc.co.uk/makerbox)
@@ -185,6 +185,8 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Twine](https://twinery.org/)
 
+[VSDC Video Editor](http://www.videosoftdev.com/free-video-editor)
+
 [Write with Transformer](https://transformer.huggingface.co/)
 
 ## Inspiration
@@ -203,8 +205,12 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Twine for Beginners](https://damonwakes.wordpress.com/twine-for-beginners/) by Damon Wakes
 
-## Characters and Personas
+## Writing (General)
+[Plotting vs Pantsing](https://writersedit.com/fiction-writing/the-pros-and-cons-of-plotting-and-pantsing/)
 
+[Resources for Writers](https://nationalcentreforwriting.org.uk/free-resources/)
+
+## Characters and Personas
 [Character Profile: A Guide and Template](https://www.writers-online.co.uk/how-to-write/character-profile-a-guide-and-template/)
 
 [Conversation Design Process – Create a Persona](https://web.archive.org/web/20200813214219if_/https:/designguidelines.withgoogle.com/conversation/conversation-design-process/create-a-persona.html#create-a-persona-what-voice-should-i-choose)
@@ -218,7 +224,11 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Adding Info Cards to YouTube videos](https://support.google.com/youtube/answer/6140493)
 
+[Library of Congress Video Collection](https://www.loc.gov/film-and-videos/?dates=1800/1899)
+
 [Ludi Ciné](https://www.ludicine.ca/en)
+
+[Public Domain Movies](http://publicdomainmovies.net/)
 
 ## Text Generation
 [Darius Kazemi’s Corpora](https://github.com/dariusk/corpora)
@@ -232,7 +242,7 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 ## Writing with AI
 [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
 
-[How to write with Artificial Intelligence](https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3)
+[How to generate text with Artificial Intelligence](https://colab.research.google.com/drive/1VLG8e7YSEwypxU-noRNhsv5dW4NfTGce)
 
 [Expressive Intelligence Studio](https://eis.ucsc.edu/) (UCSC’s AI research lab which produces a host of tools and example games related to proc-gen & AI for writers, including some of those in the [tools](https://github.com/IngameDundee/CreativityAmplification/wiki/Bibliography-and-Resources#tools) section above) 
 
