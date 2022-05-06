@@ -8,7 +8,7 @@ The approaches outlined in this guide are by no means exhaustive or prescriptive
 
 ## 1.1 Using [InGAME](https://www.innovationforgames.com/) Toolkits
 
-The remainder of this guide includes 3 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These additions can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. **[Bold links](fakelink)** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
+The remainder of this guide includes 4 main sections, plus a series of additional documents (elsewhere on the site) which make up the toolkit. These additions can be mixed and matched along with those from other toolkits to build a custom collection of the resources you need. **[Bold links](fakelink)** are defined in the [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary). If you feel something is missing from the existing toolkits or would like to suggest a topic for InGAME toolkits to cover, please contact: enquiries@innovationforgames.com 
 
 ### 1.1.1 In This Wiki
 
@@ -19,6 +19,9 @@ Describes what the guide means by text generation, offers some examples of gener
 Suggests some experiments to undertake with text generators to increase your understanding.
 
 [Section 4](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#4-writing-process)
+Develops a potential writing process for working with text generation.
+
+[Section 5](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-with-Text-Generators#5-what-next)
 Suggests how you might build on your experiments and offers some areas for further study.
 
 ### 1.1.2. Additional Documents
