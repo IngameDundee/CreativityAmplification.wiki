@@ -54,6 +54,8 @@ Experiments which specifically explore techniques and processes for writing with
 ## [Text Generation Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Text-Generation-Case-Studies)
 Experiments which specifically explore techniques and processes for writing with and for text generation technologies.
 
+## [Interactive Film and TV Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Interactive-Film-and-TV-Case-Studies)
+
 # [Glossary](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary/)
 
 A glossary of terms used across the toolkits. **[Bold links](fakelink)** will take you to the definition of that word in the Glossary.
