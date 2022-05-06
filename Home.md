@@ -33,7 +33,7 @@ Writers who do not work or intend to work within games but are nevertheless inte
 
 This toolkit is intended for writers who have never worked with AI but are curious as to how it might be applied to their work or benefit their writing. The guide assumes no previous knowledge of AI or coding.
 
-## Writing for Interactive Film and TV
+## [Writing for Interactive Film and TV](https://github.com/IngameDundee/CreativityAmplification/wiki/Writing-for-Interactive-Film-&-TV)
 
 This toolkit is intended for writers who have never worked in interactive film and/or TV but are curious as to how they might be able to expand their skills to prepare for working in this emerging medium. The guide assumes no previous knowledge of coding or interactive film and TV, although it does assume a basic understanding of scriptwriting. It attempts to be low code rather than no code and therefore assumes a basic understanding of the interactive fiction (IF) authoring tool [Twine](https://twinery.org/), and basic video editing too. Toolkit users who have never written a script before may find it useful to read a more general book on scriptwriting or some [articles with key tips](https://nationalcentreforwriting.org.uk/article/5-common-scriptwriting-mistakes-and-how-to-fix-them/) before beginning. Users of this toolkit may also want to familiarise themselves with Twine and a video editing programme such as [VSCD](http://www.videosoftdev.com/free-video-editor) or [Filmora](https://filmora.wondershare.net/) prior to commencing.
 
