@@ -49,6 +49,9 @@ Placing generators or [grammars](https://github.com/IngameDundee/CreativityAmpli
 # Numeric Variable/Value
 A variable expressed as a number.
 
+# Pantsing
+Beginning a creative project with no plan or clear goal. (As in ‘flying by the seat of your pants’).
+
 # Persona
 In relation to AI, a persona is usually the ‘personality’ of the AI agent, and may include sample responses to key user questions. It is used to aid design and give character to the agent.
 
