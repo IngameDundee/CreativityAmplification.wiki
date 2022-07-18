@@ -106,7 +106,7 @@ Interactive TV and Film come in a wide variety of forms. They may be animated or
 Only tools which are entirely free to use both to create and share content are included in this tools list. Therefore, you might see more tools available which are not included here. Also, new tools are being developed all the time. The three tools described below offer a range of different affordances and will be suited to different types of project.
 
 ### 2.3.1 YouTube
-Perhaps the most straightforward method of creating interactive TV and film, YouTube simply requires you to upload videos and link them using [End Screens](https://support.google.com/youtube/answer/6388789) or Cards. 
+Perhaps the most straightforward method of creating interactive TV and film, YouTube simply requires you to upload videos and link them using [End Screens](https://support.google.com/youtube/answer/6388789) or [Cards](https://support.google.com/youtube/answer/6140493?hl=en-GB&ref_topic=9257785). 
 
 The story is created purely through branches, which although simple from a technical standpoint, means that you either need a lot of videos to branch to, or highly creative and intersting choices to make choosing between them more compelling. However, sharing is very easy once videos are published.
 
