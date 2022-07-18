@@ -206,7 +206,7 @@ As mentioned above, you may wish to expand on your initial sketch, or this scrip
 ### 3.2.2 Exercise 2: Write and Implement Video in a Short Interactive Film
 If you completed the previous exercise, you will already have a loose plan which you can now expand into a full script.
 
-If your script is your starting point, begin this exercise by choosing a well-known fairy tale or nursery rhyme. For example ‘Little Miss Muffet’. Consider how much you will need to convey in your initial video. Will this all be achieved visually? Will dialogue or other audio be needed. Try to keep things as simple as you can. For example:
+If your script is your starting point, begin this exercise by choosing a well-known fairy tale or nursery rhyme. For example ‘Little Miss Muffet’. Consider how much you will need to convey in your initial video. Will this all be achieved visually? Will dialogue or other audio be needed? Try to keep things as simple as you can. For example:
 
 `SCENE 1: Miss Muffet is sitting on her tuffet, eating cuds and whey from a bowl.`
 `FX: Eating noises, spoon scraping bowl`
