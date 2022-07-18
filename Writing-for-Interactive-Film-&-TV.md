@@ -32,7 +32,7 @@ A glossary of terms used across the toolkits.
 **[Background Information](https://github.com/IngameDundee/CreativityAmplification#background)**
 A brief overview of the researcher and research behind this toolkit. 
 
-**Interactive TV Case Studies**
+**[Interactive TV Case Studies](https://github.com/IngameDundee/CreativityAmplification/wiki/Interactive-Film-and-TV-Case-Studies)**
 Case studies of some interactive TV  experiments undertaken during the development of this toolkit.
 
 # 2. What is Interactive Film & TV?
