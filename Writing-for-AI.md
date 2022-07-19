@@ -199,7 +199,7 @@ Testable within the Integrated Authoring Tool. Comes with a template for Unity, 
 *Support:*
 •	Website includes videos, playable demos and written documentation
 •	An in-tool tutorial is provided (although it is easier to understand after completing video tutorials)
-•	The project Github page includes further information and assets
+•	The [project Github page](https://github.com/GAIPS-INESC-ID/FAtiMA-Toolkit) includes further information and assets
 
 ### 2.3.4 Spirit AI Character Engine 
 Spirit AI’s Character Engine (CE) was a tool aimed at writers with a good understanding of conversational narrative and logic. It could be integrated into games made with Unreal and Unity to handle dialogue options and character personality. It had no standalone output formats, but came with templates that would allow solo developers to create simple Unity scenes. As of 2021, it has ceased development and is no longer available to download. It is included in this document for reference only. For those interested in a tool of this kind, CE’s base authoring tool, [Expressionist](https://github.com/james-owen-ryan/expressionist) is still available.
