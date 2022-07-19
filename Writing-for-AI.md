@@ -220,9 +220,11 @@ Spirit AI’s Character Engine (CE) was a tool aimed at writers with a good unde
 
 *[Spirit AI Character Engine](https://web.archive.org/web/20210115183354/https:/www.spiritai.com/character-engine/)*
 
-*Output format:* Unity/Unreal for Mac, PC or console. No mobile support.
+*Output format:* 
+Unity/Unreal for Mac, PC or console. No mobile support.
 
 *Author Interface:*
+
 •	Script view for main dialogue options, menus and databases (with a combination of drop-down choices and free form text entry) to handle all other information
 
 •	28 player intent presets covering a variety of questions (e.g. where, when, what, who) and statements (e.g. insult, compliment, greeting, confused)
@@ -236,6 +238,7 @@ Spirit AI’s Character Engine (CE) was a tool aimed at writers with a good unde
 •	In-tool testing environment
 
 *Player Interface:*
+
 •	Baseline is natural language text entry or menu-based, but due to Unity and Unreal integration, this can be customised as required by the development team for virtually any kind of interface
 
 *Support:*
