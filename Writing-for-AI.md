@@ -180,25 +180,39 @@ FAtiMA is an open-source tool for creating AI-powered characters. It requires a 
 *[FAtiMA Toolkit](https://fatima-toolkit.eu/1-what-is-fatima-toolkit/)* 
 
 *Output Format:* 
+
 Testable within the Integrated Authoring Tool. Comes with a template for Unity, but due to being open source, is theoretically compatible with any game engine.
 
 *Author Interface:* 
+
 •	Integrated Authoring Tool creates a Scenario file which stores character, world and dialogue information and a Cognitive Rules file which records all the rules and variables which determine character actions
+
 •	Characters can be created with an initial Knowledge Base (their thoughts, beliefs and known information), Emotional State (characters may experience varying degrees of paired emotions: resentment/happy-for, pity/gloating, hope/fear, pride/shame, admiration/reproach, joy/distress, gratitude/anger, relief/disappointment and satisfaction/fear-confirmed. They can also express feelings towards objects ranging from love to hate.
+
 •	The Emotional Decision Making system allows for the assessment of stats in the various above categories in order to determine dialogue choices
+
 •	Social Importance allows allocation of how important something is to the character in order to rank decisions 
+
 •	Comme il Faut is a system which determines which social actions characters should take according to social expectations (for example, greetings, farewells, responses to insults etc)
+
 •	Dialogue Manager allows writers to author the text characters will speak and set the conditions under which they will speak using a series of tags and variables. It also contains a map view in order to allow ease of checking narrative pathways
+
 •	World Model allows the writer to set not only dialogue actions, but also other actions the character may make (movement, animation etc) although these will need to be coded in the game engine too in order to work.
+
 •	Metabeliefs are a further tool for determining what actions characters should take according to their beliefs and previous actions.
 
 *Player Interface:*
+
 •	In-game testing via the Simulator allows clicking of links to choose action and/or dialogue options for any character
+
 •	Unity template includes a menu-based system which displays available options
 
 *Support:*
+
 •	Website includes videos, playable demos and written documentation
+
 •	An in-tool tutorial is provided (although it is easier to understand after completing video tutorials)
+
 •	The [project Github page](https://github.com/GAIPS-INESC-ID/FAtiMA-Toolkit) includes further information and assets
 
 ### 2.3.4 Spirit AI Character Engine 
