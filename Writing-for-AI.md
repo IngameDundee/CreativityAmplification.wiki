@@ -239,8 +239,10 @@ Unity/Unreal for Mac, PC or console. No mobile support.
 
 *Player Interface:*
 
-•	Baseline is natural language text entry or menu-based, but due to Unity and Unreal integration, this can be customised as required by the development team for virtually any kind of interface
+•	Natural language text entry or menu-based
 
+•	Unity and Unreal integration allows customisation as required by the development team for virtually any kind of interface
+	
 *Support:*
 
 •	N/A
