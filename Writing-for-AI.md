@@ -177,7 +177,7 @@ Google Actions is a development tool for creating conversational games and narra
 ### 2.3.3 FAtiMA Toolkit
 FAtiMA is an open-source tool for creating AI-powered characters. It requires a deep knowledge of AI systems, conversational structures and variable management, although it does come with robust documentation and video tutorials. 
 
-[FAtiMA Toolkit](https://fatima-toolkit.eu/1-what-is-fatima-toolkit/) 
+*[FAtiMA Toolkit](https://fatima-toolkit.eu/1-what-is-fatima-toolkit/)* 
 
 *Output Format:* 
 Testable within the Integrated Authoring Tool. Comes with a template for Unity, but due to being open source, is theoretically compatible with any game engine.
