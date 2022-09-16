@@ -175,7 +175,7 @@ So far we’ve focussed on pre-trained AI. However, it’s also possible to trai
 ### 3.2.1 Exercise 4 – AI-aided Analysis
 Gather together some of your writing. The more the better, but you’ll need at least 50,000 words for this to work well. Alternatively, you could use work which is freely available online – for example, [scripts from BBC writers’ room](https://www.bbc.co.uk/writersroom/scripts), or [novels from Project Gutenberg](https://www.gutenberg.org/).
 
-Follow this [step-by-step guide](https://medium.com/@cmacfaddin/update-how-to-write-with-artificial-intelligence-c6dedeafe1f3) to train the AI on your data. 
+Follow this [step-by-step guide](https://colab.research.google.com/drive/1VLG8e7YSEwypxU-noRNhsv5dW4NfTGce?usp=sharing) to train the AI on your data. 
 
 When your output is ready, take some time to read it and consider the following questions:
 
