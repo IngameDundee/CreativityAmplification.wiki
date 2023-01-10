@@ -100,13 +100,13 @@ This section provides a non-exhaustive list of some of the AI systems available 
 ### 2.3.1 Chatbots
 Unfortunately, Zo was taken offline in 2019. However, there are other **[chatbots](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#chatbot)** available. While most are more limited than Zo in their ability to make creative suggestions, with a little patience, they can act as useful partners for overcoming creative blocks.
 
-*[Mitsuku](https://www.pandorabots.com/mitsuku/)* 
+*[Kuki](https://chat.kuki.ai/chat)* 
 
 *Developer:* Pandabots/Steve Worswick
 
-*Overview:* Mitsuku is consistently rated as one of the best conversational chatbots freely available. It is regularly updated, and will often highlight new conversational features or suggested topics on the website landing page. While it can theoretically discuss anything, it copes best with small talk such as favourite colours, foods and so on. It will occasionally ask questions and attempt to instigate new lines of conversation.
+*Overview:* Once called Mitsuku, Kuki is consistently rated as one of the best conversational chatbots freely available. It is regularly updated, and will often highlight new conversational features or suggested topics on the website landing page. While it can theoretically discuss anything, it copes best with small talk such as favourite colours, foods and so on. It will occasionally ask questions and attempt to instigate new lines of conversation.
 
-*Quickstart Guide:* Type into the command line to begin chatting with Mitsuku. Try not to use multiple sentences, or sentences with multiple clauses as this will result in less coherent responses. 
+*Quickstart Guide:* Sign up for an account. Type into the command line to begin chatting with Kuki. Try not to use multiple sentences, or sentences with multiple clauses as this will result in less coherent responses. 
 
 ### 2.3.2 GPT2/3
 GPT stands for Generative Pre-Trained Transformer. GPT2&3 are AI systems which are trained on enormous corpuses of textual data to look for patterns and associations in the texts. This information is then used to generate best fit responses when given user-entered prompts. It’s a little like the autocorrect function on a smart phone, but far more advanced, and capable of much more complex text generation. 
