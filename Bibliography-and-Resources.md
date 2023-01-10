@@ -161,6 +161,8 @@ Woolf, Max (2021) ‘Train a GPT-2 Text-Generating Model with GPU for Free’, _
 
 [Charisma AI](https://charisma.ai/)
 
+[Chat GPT](https://chat.openai.com/chat)
+
 [Expressionist](https://github.com/james-owen-ryan/expressionist)
 
 [Filmora](https://filmora.wondershare.net/filmora-video-editor.html)
