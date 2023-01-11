@@ -9,7 +9,7 @@ Look at some examples of existing narratives or games that use that CA in variou
 Look at some examples of relevant writing tools or techniques, (e.g: [Charisma AI](https://charisma.ai/), [Twine](https://twinery.org/), [Text Generators](http://www.languageisavirus.com/index.php#.YIfg031Kj0o) )  Choose the one most suited to your needs, or which interests you most.
 
 # Step 3: 
-Review your chosen example narrative or tool. This may mean working through a tutorial or two, or creating something very simple (such as an adaptation of a fairy tale). Consider likes, dislikes, what worked well, what could be improved.
+Review your chosen example narrative or tool. In the case of a tool, this may mean working through a tutorial or two, or creating something very simple (such as an adaptation of a fairy tale). Consider likes, dislikes, what worked well, what could be improved.
 
 # Step 4: 
 Using what you learned in Step 3, design a short interactive piece which you can create using your chosen tool. It may help to set some **[constraints](https://github.com/IngameDundee/CreativityAmplification/wiki/Glossary#constraints)**, both narrative and technical (e.g. “Must use X feature which I enjoyed”, “Must not use X feature which caused an issue during review”, “Must include conversation between 2 characters”)
